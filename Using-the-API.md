@@ -16,8 +16,9 @@ HTTP/1.1 201 Created
 {"_id":"user1","_rev":"1-11d350c05b4b5e347b7cec0788209182","id":"user1","name":"User One"}
 ```
 ### POST
+Use `POST` if you don't want to provide your own id
 ``` bash
-curl -X POST -d@/tmp/user1.json -i http://localhost:9393/api/user -H "Content-Type: application/json"
+curl -X POST -d@/tmp/some_user.json -i http://localhost:9393/api/user -H "Content-Type: application/json"
 ```
 
 ## Retrieve
