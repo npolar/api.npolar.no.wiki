@@ -26,7 +26,7 @@ curl -X POST -d@/tmp/some_user.json -i http://localhost:9393/api/user -H "Conten
 curl -X GET http://localhost:9393/api/user/user1 -H "Accept: application/json"
 curl -X GET http://localhost:9393/api/user/user1.json > /tmp/user1.json
 ```
-
+List of ids: [/api/user/.json](http://localhost:9393/api/user/.json)
 ## Update
 ``` bash
 curl -i -d@/tmp/user1.json -X PUT http://localhost:9393/api/user/user1.json
