@@ -1,11 +1,17 @@
 ### Curl
 #### Create
+``` bash
+curl -X PUT http://localhost:9393/api/user/user1 -d'{"id": "user1", "name":"User One"}'
+```
 ``` json
-curl -X PUT http://localhost:9393/api/user/id -d'{"id": "user1", "name":"Nice Name"}'
+{"_id":"user1","_rev":"1-11d350c05b4b5e347b7cec0788209182","id":"user1","name":"User One"}
 ```
 
 #### Retrieve
-curl -X GET
+``` json
+curl -X GET http://localhost:9393/api/user/user1 -H "Accept: application/json"
+curl -X GET http://localhost:9393/api/user/user1.json
+```
 
 #### Update
 curl -X PUT
