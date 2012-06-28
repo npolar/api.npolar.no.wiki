@@ -20,5 +20,10 @@ curl -X PUT
 ``` json
 curl -XDELETE http://localhost:9393/api/user/user1?rev=1-021a6c10e646c186d1b1f3f3c8212c72
 ```
-
- 
+Attempting to delete without a revision
+``` bash
+curl -XDELETE http://localhost:9393/api/user/user1
+```
+``` http
+HTTP/1.1 409 Conflict
+```
