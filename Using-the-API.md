@@ -34,7 +34,7 @@ $ curl -i -d@/tmp/user1.json -X PUT http://localhost:9393/api/user/user1.json
 ``` http
 HTTP/1.1 201 Created
 ```
-The above works *once* because `/tmp/user1.json` contains the correct revision. If you replay the PUT, you will get a 409 Conflict error. Nothing happens if you attempt to update without a revision or with the wrong revision
+The above works *once* because `/tmp/user1.json` contains the correct revision. If you replay the PUT, you will get a 409 Conflict error.
 ``` bash
 $ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json
 $ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json?rev=wrong
