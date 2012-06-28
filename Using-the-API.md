@@ -2,22 +2,20 @@ Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::Json
 
 ### Curl
 #### Create
+Either one
 ``` bash
-curl -X PUT http://localhost:9393/api/user/user1 -d'{"id": "user1", "name":"User One"}'
+curl -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
+curl -X PUT http://localhost:9393/api/user/user -d'{"id": "user1", "name":"User One"}' -H "Content-Type: application/json"
 ```
+Headers
 ``` http
 HTTP/1.1 201 Created
 ```
+Body
 ``` json
 {"_id":"user1","_rev":"1-11d350c05b4b5e347b7cec0788209182","id":"user1","name":"User One"}
 ```
-Attempting update
-``` bash
-$ curl -i -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
-```
-``` http
-HTTP/1.1 409 Conflict
-```
+
 
 #### Retrieve
 ``` json
@@ -27,6 +25,14 @@ curl -X GET http://localhost:9393/api/user/user1.json
 
 #### Update
 curl -X PUT
+
+Attempting to update without revision leads to conflict
+``` bash
+$ curl -i -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
+```
+``` http
+HTTP/1.1 409 Conflict
+```
 
 #### Delete
 ``` json
