@@ -1,6 +1,6 @@
 Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::JsonApi` instance
 
-### Curl
+## Curl
 #### Create
 Either one
 ``` bash
