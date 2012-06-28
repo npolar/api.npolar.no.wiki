@@ -1,4 +1,4 @@
-Assuming `/api/user`(/api/user) runs a `Npolar::Api::JsonApi` instance
+Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::JsonApi` instance
 
 ### Curl
 #### Create
