@@ -1,7 +1,7 @@
 Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::JsonApi` instance
 
 ## Curl
-#### Create
+### Create
 ``` bash
 curl -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
 curl -X PUT http://localhost:9393/api/user/userH -d'{"id": "user1", "name":"User Header"}' -H "Content-Type: application/json"
@@ -16,13 +16,13 @@ HTTP/1.1 201 Created
 ```
 
 
-#### Retrieve
+### Retrieve
 ``` bash
 curl -X GET http://localhost:9393/api/user/user1 -H "Accept: application/json"
 curl -X GET http://localhost:9393/api/user/user1.json
 ```
 
-#### Update
+### Update
 ``` bash
 curl -X PUT http://localhost:9393/api/user/user1?rev=1-021a6c10e646c186d1b1f3f3c8212c72 -d {''}
 ```
@@ -36,7 +36,7 @@ $ curl -i -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "n
 HTTP/1.1 409 Conflict
 ```
 
-#### Delete
+### Delete
 ``` bash
 curl -XDELETE http://localhost:9393/api/user/user1?rev=1-021a6c10e646c186d1b1f3f3c8212c72
 ```
