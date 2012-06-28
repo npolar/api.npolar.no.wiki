@@ -5,7 +5,7 @@ Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::Json
 Either one
 ``` bash
 curl -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
-curl -X PUT http://localhost:9393/api/user/user -d'{"id": "user1", "name":"User One"}' -H "Content-Type: application/json"
+curl -X PUT http://localhost:9393/api/user/userH -d'{"id": "user1", "name":"User Header"}' -H "Content-Type: application/json"
 ```
 Headers
 ``` http
