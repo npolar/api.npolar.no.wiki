@@ -1,8 +1,8 @@
 Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::JsonApi` instance
 
-## Curl
-### Create
-#### PUT
+# Curl
+## Create
+### PUT
 ``` bash
 curl -i -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
 curl -i -X PUT http://localhost:9393/api/user/userH -d'{"id": "user1", "name":"User Header"}' -H "Content-Type: application/json"
@@ -15,18 +15,18 @@ HTTP/1.1 201 Created
 ``` json
 {"_id":"user1","_rev":"1-11d350c05b4b5e347b7cec0788209182","id":"user1","name":"User One"}
 ```
-#### POST
+### POST
 ``` bash
 curl -X POST -d@/tmp/user1.json -i http://localhost:9393/api/user -H "Content-Type: application/json"
 ```
 
-### Retrieve
+## Retrieve
 ``` bash
 curl -X GET http://localhost:9393/api/user/user1 -H "Accept: application/json"
 curl -X GET http://localhost:9393/api/user/user1.json > /tmp/user1.json
 ```
 
-### Update
+## Update
 ``` bash
 curl -i -d@/tmp/user1.json -X PUT http://localhost:9393/api/user/user1.json
 ```
@@ -40,8 +40,8 @@ HTTP/1.1 201 Created
 ```
 The above works *once* because `/tmp/user1.json` contains the correct revision. If you replay the PUT, you will get a 409 Conflict error.
 ``` bash
-$ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json
-$ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json?rev=wrong
+curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json
+curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json?rev=wrong
 
 ```
 
@@ -49,7 +49,7 @@ $ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json?re
 HTTP/1.1 409 Conflict
 ```
 
-### Delete
+## Delete
 ``` bash
 curl -X DELETE http://localhost:9393/api/user/user1?rev=1-021a6c10e646c186d1b1f3f3c8212c72
 ```
