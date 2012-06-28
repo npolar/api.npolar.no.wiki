@@ -3,8 +3,8 @@ Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::Json
 ## Curl
 ### Create
 ``` bash
-curl -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
-curl -X PUT http://localhost:9393/api/user/userH -d'{"id": "user1", "name":"User Header"}' -H "Content-Type: application/json"
+curl -i -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
+curl -i -X PUT http://localhost:9393/api/user/userH -d'{"id": "user1", "name":"User Header"}' -H "Content-Type: application/json"
 ```
 
 ``` http
@@ -24,7 +24,7 @@ curl -X GET http://localhost:9393/api/user/user1.json > /tmp/user1.json
 
 ### Update
 ``` bash
-$ curl -i -d@/tmp/user1.json -X PUT http://localhost:9393/api/user/user1.json?rev=1-11d350c05b4b5e347b7cec0788209182
+$ curl -i -d@/tmp/user1.json -X PUT http://localhost:9393/api/user/user1.json
 ```
 
 ``` json
@@ -34,9 +34,11 @@ $ curl -i -d@/tmp/user1.json -X PUT http://localhost:9393/api/user/user1.json?re
 ``` http
 HTTP/1.1 201 Created
 ```
-Noting but a conflict error happens if you attempt to update without revision or with the wrong revision
+The above works *once* because `/tmp/user1.json` contains the correct revision. If you replay the PUT, you will get a 409 Conflict error. Nothing happens if you attempt to update without a revision or with the wrong revision
 ``` bash
 $ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json
+$ curl -i -X PUT http://localhost:9393/api/user/user1.json -d@/tmp/user1.json?rev=wrong
+
 ```
 
 ``` http
@@ -47,7 +49,7 @@ HTTP/1.1 409 Conflict
 ``` bash
 curl -XDELETE http://localhost:9393/api/user/user1?rev=1-021a6c10e646c186d1b1f3f3c8212c72
 ```
-Attempting to delete without a revision
+Attempting to delete without a revision, or with the wrong revision, also leads to conflict
 ``` bash
 curl -XDELETE http://localhost:9393/api/user/user1
 ```
