@@ -11,7 +11,8 @@ HTTP/1.1 201 Created
 ``` json
 {"_id":"user1","_rev":"1-11d350c05b4b5e347b7cec0788209182","id":"user1","name":"User One"}
 ```
-Attempting update``` bash
+Attempting update
+``` bash
 $ curl -i -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
 ```
 ``` http
