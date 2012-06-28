@@ -2,16 +2,15 @@ Assuming [`/api/user`](http://localhost:9393/api/user) runs a `Npolar::Api::Json
 
 ## Curl
 #### Create
-Either one
 ``` bash
 curl -X PUT http://localhost:9393/api/user/user1.json -d'{"id": "user1", "name":"User One"}'
 curl -X PUT http://localhost:9393/api/user/userH -d'{"id": "user1", "name":"User Header"}' -H "Content-Type: application/json"
 ```
-Headers
+
 ``` http
 HTTP/1.1 201 Created
 ```
-Body
+
 ``` json
 {"_id":"user1","_rev":"1-11d350c05b4b5e347b7cec0788209182","id":"user1","name":"User One"}
 ```
