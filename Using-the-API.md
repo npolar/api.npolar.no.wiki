@@ -1,3 +1,5 @@
+Assuming `/api/user`(/api/user) runs a `Npolar::Api::JsonApi` instance
+
 ### Curl
 #### Create
 ``` bash
