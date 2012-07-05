@@ -3,4 +3,4 @@
 * [README](https://github.com/npolar/api.npolar.no/blob/master/README.md)
 
 ### Users
-* [Using the API](/wiki/Using-the-API)
+* [Using the API](https://github.com/npolar/api.npolar.no//wiki/Using-the-API)
