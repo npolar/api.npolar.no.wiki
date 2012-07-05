@@ -6,6 +6,7 @@ The authorizer performs authentication and authorization using lambda functions.
 # default authenticator
 lambda {|auth, request| auth.match? (request.username, request.password)
 }
+```
 **Authorization**
 ``` ruby
 # default authorizer
