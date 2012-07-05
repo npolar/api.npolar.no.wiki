@@ -7,4 +7,6 @@ def get(id, params={}) # end
 def head(id, params={}) # end
 def post(data, params={}) # end
 put(id, data, params={}) # end
+
 ```
+* [CouchDB](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/storage/couch.rb)
