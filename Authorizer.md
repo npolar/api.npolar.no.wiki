@@ -1,29 +1,39 @@
-`Npolar::Auth::Authorizer` is Rack middleware for system- and role-based access control.
+`Npolar::Auth::Authorizer` is Rack middleware for role-based access control.
 
-The authorizer performs authentication and authorization using lambda functions.
+The authorizer will restrict `GET` and `HEAD` requests to users with a `reader` role, and `POST`, `PUT`, and `DELETE` to those with a `writer` role, in a specified system.
 
+The authorizer performs authentication and authorization using lambda functions:
 **Authentication**
 ``` ruby
-# default authenticator
+# default authenticated?
 lambda {|auth, request| auth.match? (request.username, request.password)
 }
 ```
 **Authorization**
 ``` ruby
-# default authorizer
-lambda {|auth, system, request|
-#
+# default authorized? lambda {|auth, system, request|
+ # GET, HEAD
+ auth.roles.include? "reader"
+ # DELETE, POST, PUT: auth.roles.include? "writer"
 }
 ```
+If you want different roles or different logic, just inject your own lambdas.
 
-### Use
-``` ruby
-use Npolar::Auth::Authorizer, { :auth => auth, :system => system }
-```
-
-The `:auth` backend should implement the following methods
+If you use the deault lambdad, the `:auth` backend should implement the following methods
 
 ``` ruby
 def match?(*args) end
 def roles(system) end
+# optional
+def username=username end
+def username end
+```
+## Use
+### LDAP
+``` ruby
+use Npolar::Auth::Authorizer, {
+  :auth => Net::LDAP.new # { }, 
+  :system => "system",
+  :authenticated? => Npolar::Auth::Ldap.autenticator
+}
 ```
