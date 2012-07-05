@@ -7,4 +7,5 @@ The `:auth` backend should implement the following methods
 
 ``` ruby
 def username=username end
+def roles(system) end
 ```
