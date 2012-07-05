@@ -6,19 +6,19 @@ The authorizer performs authentication and authorization using lambda functions:
 **Authentication**
 ``` ruby
 # default authenticated?
-lambda {|auth, request| auth.match? (request.username, request.password)
-}
+lambda {|auth, request| auth.match? (request.username, request.password)}
 ```
 **Authorization**
 ``` ruby
-# default authorized? lambda {|auth, system, request|
+# default authorized?
+lambda {|auth, system, request|
  # GET, HEAD: auth.roles.include? "reader"
  # DELETE, POST, PUT: auth.roles.include? "writer"
 }
 ```
 If you want different roles or different logic, just inject your own lambdas.
 
-If you use the deault lambdad, the `:auth` backend should implement the following methods
+If you use the default lambdas, the `:auth` backend should implement the following methods
 
 ``` ruby
 def match?(*args) end
