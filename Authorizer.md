@@ -12,8 +12,7 @@ lambda {|auth, request| auth.match? (request.username, request.password)
 **Authorization**
 ``` ruby
 # default authorized? lambda {|auth, system, request|
- # GET, HEAD
- auth.roles.include? "reader"
+ # GET, HEAD: auth.roles.include? "reader"
  # DELETE, POST, PUT: auth.roles.include? "writer"
 }
 ```
@@ -32,8 +31,8 @@ def username end
 ### LDAP
 ``` ruby
 use Npolar::Auth::Authorizer, {
-  :auth => Net::LDAP.new # { }, 
-  :system => "system",
+  :auth => Net::LDAP.new { :host => "ldap.local" }, # see ... 
+  :system => "system.dn",
   :authenticated? => Npolar::Auth::Ldap.autenticator
 }
 ```
