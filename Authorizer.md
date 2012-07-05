@@ -1,6 +1,7 @@
 `Npolar::Auth::Authorizer` is Rack middleware for system- and role-based access control.
 
 The authorizer performs authentication and authorization using lambda functions.
+
 **Authentication**
 ``` ruby
 # default authenticator
