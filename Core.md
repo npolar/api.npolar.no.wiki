@@ -1,10 +1,11 @@
-The API [core]() is an intentionally minimalist request handler, where as much logic as possible is pluggable.
+The API [core]() is an extensible HTTP request handler for manipulating documents in a collection.
+Each API endpoint runs on its own core, this allows for easy customization of each collection's behavior.
 
-The core acts as a gatekeeper for requests. If everything is allright it just forwards requests to a storage backend that creates the response, including status code. Otherwise it feeds clients one of a rich arsenal of HTTP [status codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) along with a JSON error document.
+The core acts as a gatekeeper for requests. If everything is allright it just forwards requests to a [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage) backend that does the real work, including returning the response, with the appropriate HTTP [status code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).
 
-Common statuses like `200 OK`, `201 Created`, `404 Not found` is handled by the [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage) object, while `401`/`403` is handled by the [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer)).
+Common statuses like `200 OK`, `201 Created`, `404 Not found` are therefore originating from the core. Likewise auth* failures (`401`/`403`) are returned from a [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer)) or other security middleware.
 
-The core responds with
+The following are the most important error statuses returned by the core, with a JSON error document:
 * `405` if request method is banned
 * `406` if request format is unsupported
 * `412` if validation or other precondition fails
