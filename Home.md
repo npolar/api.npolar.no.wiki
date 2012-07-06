@@ -2,6 +2,7 @@
 ### Developers
 * [README](https://github.com/npolar/api.npolar.no/blob/master/README.md)
 * [Core](https://github.com/npolar/api.npolar.no/wiki/Core)
+* [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage)
 * Authorizer
 * Validator
 * Transformer
