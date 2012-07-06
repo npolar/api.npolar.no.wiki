@@ -1,4 +1,4 @@
-The API [core]() is an intentionally minimalist request handler, where as much logic as possible is pluggable trough injecting lambda functions.
+The API [core]() is an intentionally minimalist request handler, where as much logic as possible is pluggable, most often by injecting lambda functions.
 
 The core acts as a gatekeeper for requests. If everything is allright it just forwards requests to a storage backend that creates the response, including a `OK` status code (`20x`). Otherwise it feeds clients one of a rich arsenal of HTTP [status codes](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) along with a JSON error document.
 
