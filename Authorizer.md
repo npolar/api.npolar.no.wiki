@@ -1,6 +1,6 @@
-`Npolar::Auth::Authorizer` is Rack middleware for role-based access control.
+The [Authorizer]() is Rack middleware for role-based access control.
 
-The authorizer will restrict `GET` and `HEAD` requests to users with a `reader` role, and `POST`, `PUT`, and `DELETE` to those with a `writer` role, in a specified system.
+The authorizer's default behavior is to forbid `GET` and `HEAD` requests to users without a `reader` role, and `POST`, `PUT`, and `DELETE` to those with a `writer` role, in a specified system. 
 
 The authorizer performs authentication and authorization using lambda functions:
 **Authentication**
@@ -12,8 +12,8 @@ lambda {|auth, request| auth.match? (request.username, request.password)}
 ``` ruby
 # default authorized?
 lambda {|auth, system, request|
- # GET, HEAD: auth.roles.include? "reader"
- # DELETE, POST, PUT: auth.roles.include? "writer"
+ # GET, HEAD: auth.roles.include? "reader writer sysadmin"
+ # DELETE, POST, PUT: auth.roles.include? "writer sysadmin"
 }
 ```
 If you want different roles or different logic, just inject your own lambdas.
