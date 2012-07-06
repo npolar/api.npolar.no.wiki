@@ -10,6 +10,7 @@ The following are the most important error statuses returned by the core, with a
 * `406` if request format is unsupported
 * `412` if validation or other precondition fails
 * `415` if POST or PUT document is in an unsupported format
+* `422` if the POST or PUT body is unprocessable (gibberish) for the storage
 
 ### Example: POSTing foo/bad
 ``` sh
