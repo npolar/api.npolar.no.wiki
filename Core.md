@@ -1,4 +1,4 @@
-The API [core]() is an extensible HTTP request handler for manipulating documents in a collection.
+The [Core](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/api/core.rb) is an extensible HTTP request handler for manipulating documents in a collection.
 Each API endpoint runs on its own core, allowing for customization of each collection's behavior.
 
 The core acts as a gatekeeper for requests. If everything is allright it just forwards requests to a [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage) backend that does the real work, including returning a response, with an appropriate HTTP [status code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).
