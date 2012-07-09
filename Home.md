@@ -4,6 +4,7 @@
 * [Core](Core)
 * [Storage](Storage)
 * Authorizer(Authorizer)
-* Solrizer
+* Solrizer(Solrizer)
+
 ### Users
 * [Using the API](https://github.com/npolar/api.npolar.no/wiki/Using-the-API)
