@@ -1,4 +1,4 @@
-The API (`Npolar::Api::Core`) delegates all requests to a storage object, that needs to implement the following signatures:
+The [Core] delegates all requests to a storage object, that needs to implement the following signatures:
 
 ``` ruby
 def delete(id, params={}) end
