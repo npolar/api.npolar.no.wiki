@@ -1,9 +1,12 @@
-The [Core](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/api/core.rb) is an extensible HTTP request handler for manipulating documents in a collection.
-Each API endpoint runs on its own core, allowing for customization of each collection's behavior.
+The API [Core](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/api/core.rb) is a HTTP request handler for manipulating documents in a collection.
+Each API endpoint runs its own core instance, allowing for customization of each collection's behavior.
 
-The core acts as a gatekeeper for requests. If everything is allright it just forwards requests to a [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage) backend that does the real work, including returning a response, with an appropriate HTTP [status code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).
+The core's main task is to route requests to a [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage) object that does the real work, including returning a Rack-style HTTP response triplet consisting of
+* [status code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
+* headers
+* body (responding to `#each`)
 
-Common statuses like `200 OK`, `201 Created`, `404 Not found` are therefore originating from the core. Likewise auth* failures (`401`/`403`) are returned from a [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer)) or other security middleware.
+Common statuses like `200 OK`, `201 Created`, `404 Not found` are therefore **not** originating from the core. Likewise auth* failures (`401`/`403`) are returned from a [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer)) or other security middleware.
 
 The following are the most important error statuses returned by the core, with a JSON error document:
 * `405` if request method is banned
