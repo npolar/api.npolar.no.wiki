@@ -35,3 +35,17 @@ use Npolar::Auth::Authorizer, {
   :authenticated? => Npolar::Auth::Ldap.autenticator
 }
 ```
+
+### CouchDB
+
+**Roles**
+
+`Npolar::Auth::Couch`
+
+``` json
+{ "id": "datacenter-sysadmin", "type": "group", "systems": ["api"], "roles": { "api": ["sysadmin"]}}
+```
+
+{ "id": "user1", "type": "person", "groups": ["datacenter-sysadmin"],
+"roles": {"system2": ["reader"],"system3": ["editor"]}, "userPassword": "SSHA1"
+}
