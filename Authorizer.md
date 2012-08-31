@@ -46,6 +46,8 @@ use Npolar::Auth::Authorizer, {
 { "id": "datacenter-sysadmin", "type": "group", "systems": ["api"], "roles": { "api": ["sysadmin"]}}
 ```
 
+``` json
 { "id": "user1", "type": "person", "groups": ["datacenter-sysadmin"],
 "roles": {"system2": ["reader"],"system3": ["editor"]}, "userPassword": "SSHA1"
 }
+```
