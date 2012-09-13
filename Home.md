@@ -1,6 +1,8 @@
 # api.npolar.no
-### Developers
+### Operators
 * [README](https://github.com/npolar/api.npolar.no/blob/master/README.md)
+
+### Developers
 * [Core](https://github.com/npolar/api.npolar.no/wiki/Core)	
 * [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage)
 * [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer)
