@@ -9,6 +9,7 @@ put(id, data, params={}) end
 # Optional:
 def accepts end
 def formats end
+def valid?(data) end
 ```
 Storage classes: 
 * [CouchDB](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/storage/couch.rb)
