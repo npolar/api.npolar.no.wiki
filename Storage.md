@@ -5,7 +5,7 @@ def delete(id, params={}) end
 def get(id, params={}) end
 def head(id, params={}) end
 def post(data, params={}) end
-put(id, data, params={}) end
+def put(id, data, params={}) end
 # Optional:
 def accepts end
 def formats end
