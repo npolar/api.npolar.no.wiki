@@ -11,9 +11,8 @@ Common statuses like `200 OK`, `201 Created`, `404 Not found` are therefore **no
 The following are the most important error statuses returned by the core, with a JSON error document:
 * `405` if request method is banned
 * `406` if request format is unsupported
-* `412` if validation or other precondition fails
 * `415` if POST or PUT document is in an unsupported format
-* `422` if the POST or PUT body is unprocessable (gibberish) for the storage
+* `422` if the POST or PUT body is invalid
 
 ### Example: POSTing foo/bad
 ``` sh
@@ -21,5 +20,5 @@ $ curl -XPOST -H "Content-Type: foo/bad" http://localhost:9393/metadata/dataset
 ```
 ```http
 HTTP/1.1 415 Unsupported Media Type
-{"error":{"status":415,"reason":"Unsupported Media Type","explanation":"This API endpoint does not accept documents in 'bad' format, acceptable POST formats are: 'json'","uri":"http://localhost:9393/metadata/dataset","id":null,"host":"birkafjell","method":"POST","level":3,"agent":"curl/7.22.0 (x86_64-pc-linux-gnu) libcurl/7.22.0 OpenSSL/1.0.1 zlib/1.2.3.4 libidn/1.23 librtmp/2.3","path":"/metadata/dataset","params":{"format":""},"format":"*","username":"","time":"2012-07-06T11:42:11+02:00","ip":"127.0.0.1"}}
+{"error":{"status":415,"reason":"Unsupported Media Type","explanation":"This API endpoint does not accept documents in 'bad' format, acceptable POST formats are: 'json'"}}
 ```
