@@ -9,6 +9,7 @@ git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone
 cd api.npolar.no
 bundle install
 bundle exec shotgun -d # http://localhost:9393
+rspec
 ```
 
 ## Production
