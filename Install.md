@@ -7,7 +7,7 @@ Just do
 ``` sh
 git clone git://github.com/npolar/api.npolar.no && cd api.npolar.no
 bundle install
-bundle exec shotgun
+bundle exec shotgun # http://localhost:9393
 ```
 
 ## Production
