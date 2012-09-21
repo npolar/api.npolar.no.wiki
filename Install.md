@@ -5,9 +5,10 @@
 ## Development
 Just do
 ``` sh
-git clone git://github.com/npolar/api.npolar.no && cd api.npolar.no
+git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone
+cd api.npolar.no
 bundle install
-bundle exec shotgun # http://localhost:9393
+bundle exec shotgun -d # http://localhost:9393
 ```
 
 ## Production
@@ -39,7 +40,7 @@ rvm install 1.9.3-head
 ### 3. Checkout source
 ``` sh
 cd ~
-git clone git://github.com/npolar/api.npolar.no
+git clone git://github.com/npolar/api.npolar.no.git #  Read-Only git clone
 cd api.npolar.no
 bundle install --binstubs
 ```
