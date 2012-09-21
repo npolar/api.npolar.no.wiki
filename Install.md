@@ -30,6 +30,12 @@ rvm list known
 rvm install 1.9.3-head
 ```
 
+``` sh
+[api@machine ~]$ which ruby
+~/.rvm/rubies/ruby-1.9.3-head/bin/ruby
+
+```
+
 ### 3. Checkout source
 ``` sh
 sudo su - api && cd ~
