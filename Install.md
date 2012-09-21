@@ -19,17 +19,15 @@ On your preferred Linux distribution
 # sudo useradd -m -G users,wheel -s /bin/bash api
 ```
 
-### 2. Ruby via RVM
+### 2. Ruby 1.9.3-head via RVM
 ``` sh
 sudo su - api && cd ~
 curl -L https://get.rvm.io | bash -s stable
 echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bashrc
 source ~/.bashrc
-rvm requirements # and do what it suggests
+rvm requirements # Important: Install additional dependencies through your Linux package manager
 rvm list known
-#rvm install
-#rvm list
-
+rvm install 1.9.3-head
 ```
 
 ### 3. Checkout source
