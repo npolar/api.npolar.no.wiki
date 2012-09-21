@@ -12,7 +12,7 @@ bundle exec shotgun -d # http://localhost:9393
 ```
 
 ## Production
-In a production environment, we recommend running the API on [Unicorn](http://unicorn.bogomips.org/) via [Nginx](http://nginx.org/).
+In a production environment, we recommend running the API on [Unicorn](http://unicorn.bogomips.org/) via [nginx](http://nginx.org/).
 
 ### 1. Create "api" user 
 On your preferred Linux distribution
