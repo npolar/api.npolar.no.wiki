@@ -1,6 +1,6 @@
 ## Requirements
 * Linux
-* Ruby >= 1.9.3 (recommended via single user RVM setup)
+* Ruby >= 1.9.3 (preferably via [[single user RVM]](https://rvm.io/rvm/install/#explained) setup)
 
 ## Development
 Just do
@@ -17,6 +17,9 @@ In a production environment, we recommend running the API on Unicorn via Nginx.
 On your preferred Linux distribution
 ``` sh
 ```
+
+### RVM
+curl -L https://get.rvm.io | bash -s stable
 
 ### Checkout source
 ``` sh
