@@ -38,8 +38,8 @@ rvm install 1.9.3-head
 
 ### 3. Checkout source
 ``` sh
-sudo su - api && cd ~
-git clone git://github.com/npolar/api.npolar.no.
+cd ~
+git clone git://github.com/npolar/api.npolar.no
 cd api.npolar.no
 bundle install --binstubs
 ```
