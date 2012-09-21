@@ -1,6 +1,6 @@
 ## Requirements
 * Linux
-* Ruby >= 1.9.3 (preferably via [[single user RVM]](https://rvm.io/rvm/install/#explained) setup)
+* Ruby >= 1.9.3 (preferably via [RVM](https://rvm.io/rvm/install/#explained))
 
 ## Development
 Just do
@@ -18,9 +18,10 @@ On your preferred Linux distribution
 ``` sh
 ```
 
-### RVM
-curl -L https://get.rvm.io | bash -s stable
-
+### Ruby via RVM
+``` sh
+cd /home/api && curl -L https://get.rvm.io | bash -s stable
+```
 ### Checkout source
 ``` sh
 sudo su - api
