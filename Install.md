@@ -13,18 +13,21 @@ bundle exec shotgun
 ## Production
 In a production environment, we recommend running the API on Unicorn via Nginx.
 
-### Create "api" user 
+### 1. Create "api" user 
 On your preferred Linux distribution
 ``` sh
+# sudo useradd -m -G users,wheel -s /bin/bash api
 ```
 
-### Ruby via RVM
+### 2. Ruby via RVM
 ``` sh
-cd /home/api && curl -L https://get.rvm.io | bash -s stable
+sudo su - api && cd ~
+curl -L https://get.rvm.io | bash -s stable
 ```
-### Checkout source
+
+### 3. Checkout source
 ``` sh
-sudo su - api
+sudo su - api && cd ~
 git clone git://github.com/npolar/api.npolar.no.
 cd api.npolar.no
 bundle install --binstubs
