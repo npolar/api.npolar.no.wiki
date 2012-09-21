@@ -23,6 +23,13 @@ On your preferred Linux distribution
 ``` sh
 sudo su - api && cd ~
 curl -L https://get.rvm.io | bash -s stable
+echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bashrc
+source ~/.bashrc
+rvm requirements # and do what it suggests
+rvm list known
+#rvm install
+#rvm list
+
 ```
 
 ### 3. Checkout source
