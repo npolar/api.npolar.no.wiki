@@ -1,4 +1,4 @@
-## Features
+## slash Aims
 **Powerful**
 * Store any kind of document (JSON, XML, HTML, text, media/files)
 * Great [Solr](http://lucene.apache.org/solr/) search: facets/filters on any document attribute
