@@ -45,3 +45,6 @@ git clone git://github.com/npolar/api.npolar.no.git #  Read-Only git clone
 cd api.npolar.no
 bundle install --binstubs
 ```
+
+### 4. Configuration
+rsync -avP ~/api.npolar.no/example/install ~/api.npolar.no/config
