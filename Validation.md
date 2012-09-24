@@ -1,0 +1,1 @@
+The core requires a Storage object to run, and the easiest way to add validation to your API is to inject a Model with a `#valid?` method into the storage object.
