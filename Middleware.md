@@ -1,4 +1,4 @@
-The API [Core](https://github.com/npolar/api.npolar.no/wiki/Core) is minimalist by design, working mostly as a router. All heavy lifting is done by middleware, some of the most important are listed below. 
+The API [Core](https://github.com/npolar/api.npolar.no/wiki/Core) is minimalist by design, working mostly as a router. All heavy lifting is done by Rack middleware, some of the most important are listed below. 
 
 ## Authorizer
 [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer) provides simple (but pluggable) role-based access control
