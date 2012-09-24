@@ -6,7 +6,7 @@
 ### Developers
 * [Core](https://github.com/npolar/api.npolar.no/wiki/Core)	
 * [Storage](https://github.com/npolar/api.npolar.no/wiki/Storage)
-* [Middleware]
+* [Middleware](https://github.com/npolar/api.npolar.no/wiki/Middleware)
 * [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer)
 * [Solrizer](https://github.com/npolar/api.npolar.no/wiki/Solrizer)
 
