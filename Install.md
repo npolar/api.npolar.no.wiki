@@ -47,4 +47,7 @@ bundle install --binstubs
 ```
 
 ### 4. Configuration
-rsync -avP ~/api.npolar.no/example/install ~/api.npolar.no/config
+``` sh
+rsync -avP ~/api.npolar.no/example/install/ ~/api.npolar.no/config
+```
+
