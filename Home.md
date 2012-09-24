@@ -11,4 +11,4 @@
 * [Solrizer](https://github.com/npolar/api.npolar.no/wiki/Solrizer)
 
 ### Users
-* [Using the API](https://github.com/npolar/api.npolar.no/wiki/Using-the-API)
+* [Document API](https://github.com/npolar/api.npolar.no/blob/master/README.md#document-api)
