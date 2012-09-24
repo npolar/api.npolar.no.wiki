@@ -21,7 +21,7 @@ On your preferred Linux distribution
 # sudo useradd -m -G users,wheel -s /bin/bash api
 ```
 
-### 2. Ruby 1.9.3-head via RVM
+### 2. Install Ruby 1.9.3-head via RVM
 ``` sh
 sudo su - api && cd ~
 curl -L https://get.rvm.io | bash -s stable
@@ -49,9 +49,15 @@ bundle install --binstubs
 ### 4. Configuration
 ``` sh
 rsync -avP ~/api.npolar.no/example/install/ ~/api.npolar.no/config
-ln -s /home/api/api.npolar.no/config/etc/init.d/api.npolar.no /etc/init.d/ 
+ln -s /home/api/api.npolar.no/config/etc/init.d/api.npolar.no /etc/init.d/
+ln -s  
 ```
+Now #you can start the API **manually**
+``` sh 
+service api.npolar.no start
+```
+The API [running on Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) should now be available on port `9000`
 
-### 5. Start
+### 5. Run via Nginx
+Install Nginx
 Manually: `service api.npolar.no start`
-
