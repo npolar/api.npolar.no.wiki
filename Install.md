@@ -49,5 +49,9 @@ bundle install --binstubs
 ### 4. Configuration
 ``` sh
 rsync -avP ~/api.npolar.no/example/install/ ~/api.npolar.no/config
+ln -s /home/api/api.npolar.no/config/etc/init.d/api.npolar.no /etc/init.d/ 
 ```
+
+### 5. Start
+Manually: `service api.npolar.no start`
 
