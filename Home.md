@@ -2,6 +2,7 @@
 ### Operators
 * [README](https://github.com/npolar/api.npolar.no/blob/master/README.md)
 * [Install](https://github.com/npolar/api.npolar.no/wiki/Install)
+* [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration)
 	
 ### Developers
 * [Core](https://github.com/npolar/api.npolar.no/wiki/Core)	
