@@ -11,6 +11,7 @@ bundle install
 bundle exec shotgun -d # http://localhost:9393
 rspec
 ```
+Then: [Configuration]
 
 ## Production
 In a production environment, we recommend running the API on Linux with a dedicated **api** user. This allows for isolating the Ruby environment from other applications. For HTTP we recommend [Unicorn](http://unicorn.bogomips.org/) + [nginx](http://nginx.org/).
