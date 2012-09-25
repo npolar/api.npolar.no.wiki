@@ -13,7 +13,7 @@ rspec
 ```
 
 ## Production
-In a production environment, we recommend running the API on [Unicorn](http://unicorn.bogomips.org/) via [nginx](http://nginx.org/).
+In a production environment, we recommend running the API on Linux with a dedicated **api** user. This allows for isolating the Ruby environment from other applications. For HTTP we recommend [Unicorn](http://unicorn.bogomips.org/) + [nginx](http://nginx.org/).
 
 ### 1. Create "api" user 
 On your preferred Linux distribution
