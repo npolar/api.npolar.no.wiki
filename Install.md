@@ -62,12 +62,13 @@ Create a **init.d** script
 ``` sh
 # cp /home/api/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
 ```
-Now #you can start the API **manually**
+Now `root` can start the API [Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) service **manually** 
+The API [running on Unicorn] should now be available on port `9000`
+
 ``` sh 
-service api.npolar.no start
+# service api.npolar.no start
 ```
-The API [running on Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) should now be available on port `9000`
+However, what you want is probably to install a startup script.
 
 ### 5. Run via Nginx
 Install Nginx
-Manually: `service api.npolar.no start`
