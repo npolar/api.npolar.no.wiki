@@ -11,7 +11,7 @@ bundle install
 bundle exec shotgun -d # http://localhost:9393
 rspec
 ```
-Then: [Configuration]
+Next: [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration)
 
 ## Production
 In a production environment, we recommend running the API on Linux with a dedicated **api** user that also makes it easy to isolate the Ruby environment from other applications, via [RVM](https://rvm.io/). For serving HTTP we recommend [Unicorn](http://unicorn.bogomips.org/) + [nginx](http://nginx.org/).
@@ -46,8 +46,10 @@ cd api.npolar.no
 bundle install --binstubs
 ```
 
+### 4. Initial configuration
+See: [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration)
 
-#### Add startup service
+### 5. Add startup service
 Create a **init.d** script
 ``` sh
 # cp /home/api/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
@@ -60,5 +62,5 @@ The API [running on Unicorn] should now be available on port `9000`
 ```
 However, what you want is probably to install a startup script.
 
-### 5. Run via nginx
+### 6. Run via nginx
 Firstoff, [install nginx](http://wiki.nginx.org/Install)
