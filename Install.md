@@ -70,5 +70,5 @@ The API [running on Unicorn] should now be available on port `9000`
 ```
 However, what you want is probably to install a startup script.
 
-### 5. Run via Nginx
-Install Nginx
+### 5. Run via nginx
+Firstoff, [install nginx](http://wiki.nginx.org/Install)
