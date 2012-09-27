@@ -57,11 +57,13 @@ Create a **init.d** script
 ``` sh
 # cp /home/api/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
 ```
-Now `root` can start the API [Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) service **manually** 
-The API [running on Unicorn] should now be available on port `9000`
+Now `root` can control the API [Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) service **manually** 
 
+Start with
 ``` sh 
 # service api.npolar.no start
+``` 
+The API [running on Unicorn] should now be available on port `9000`
 
 Restart the API on Unicorn without affecting other services you run on nginx
 ``` sh 
