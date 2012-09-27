@@ -66,6 +66,7 @@ Start with
 The API [running on Unicorn] should now be available on port `9000`
 
 Restart the API on Unicorn without affecting other services you run on nginx
+
 ``` sh 
 # service api.npolar.no restart
 ```
