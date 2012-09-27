@@ -46,6 +46,9 @@ cd api.npolar.no
 bundle install --binstubs
 ```
 
+Later, you often need to update source with `git pull`
+
+
 ### 4. Initial configuration
 See: [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration)
 
@@ -59,7 +62,12 @@ The API [running on Unicorn] should now be available on port `9000`
 
 ``` sh 
 # service api.npolar.no start
+
+Restart the API on Unicorn without affecting other services you run on nginx
+``` sh 
+# service api.npolar.no restart
 ```
+
 However, what you want is probably to install a startup script.
 
 ### 6. Run via nginx
