@@ -19,7 +19,7 @@ In a production environment, we recommend running the API on Linux with a dedica
 ### 1. Create "api" user 
 On your preferred Linux distribution
 ``` sh
-# sudo useradd -m -G users,wheel -s /bin/bash api
+sudo useradd -m -G users,wheel -s /bin/bash api
 ```
 
 ### 2. Install Ruby 1.9.3-head via RVM
@@ -60,8 +60,9 @@ Create a **init.d** script
 Now `root` can control the API [Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) service **manually** 
 
 Start with
-
-# service api.npolar.no start
+``` sh
+sudo service api.npolar.no start
+```
 
 The API [running on Unicorn] should now be available on port `9000`
 
