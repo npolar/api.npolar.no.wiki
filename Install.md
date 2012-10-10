@@ -63,13 +63,14 @@ Start with
 ``` sh
 sudo service api.npolar.no start
 ```
-
-The API [running on Unicorn] should now be available on port `9000`
+The API is now served by Unicorn on port `9000`
 
 Now, what you want is to make sure that init script is run on reboot.
 
 On Debian/Ubuntu
+``` sh
 sudo update-rc.d api.npolar.no defaults
+```
 
 ### 6. Run via nginx
 Firstoff, [install nginx](http://wiki.nginx.org/Install)
