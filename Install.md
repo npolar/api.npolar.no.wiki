@@ -57,6 +57,21 @@ Create a **init.d** script
 # cp /home/api/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
 ```
 
+Now `root` can control the API [Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) service **manually** 
+
+Start with
+
+``` sh 
+# service api.npolar.no start
+``` 
+
+The API [running on Unicorn] should now be available on port `9000`
+
+Now, what you want is to make sure that init script is run on reboot.
+
+On Debian/Ubuntu
+sudo update-rc.d api.npolar.no defaults
+
 
 
 ### 6. Run via nginx
