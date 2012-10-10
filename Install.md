@@ -36,9 +36,10 @@ rvm install 1.9.3-head
 ``` sh
 [api@machine ~]$ which ruby
 ~/.rvm/rubies/ruby-1.9.3-head/bin/ruby
-
 ```
+
 ### 3. Checkout source
+
 ``` sh
 cd ~
 git clone git://github.com/npolar/api.npolar.no.git #  Read-Only git clone
@@ -46,26 +47,31 @@ cd api.npolar.no
 bundle install --binstubs
 ```
 
-
-
-
 ### 4. Initial configuration
 See: [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration)
 
 ### 5. Add startup service
 Create a **init.d** script
+
 ``` sh
 # cp /home/api/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
 ```
+
 Now `root` can control the API [Unicorn](https://github.com/npolar/api.npolar.no/blob/master/example/install/unicorn.rb) service **manually** 
 
 Start with
 ``` sh 
 # service api.npolar.no start
 ``` 
+
 The API [running on Unicorn] should now be available on port `9000`
 
-However, what you want is probably to install a startup script.
+Now, what you want is to make sure that init script is run on reboot.
+
+On Debian/Ubuntu
+``` bash
+sudo update-rc.d api.npolar.no defaults
+```
 
 ### 6. Run via nginx
 Firstoff, [install nginx](http://wiki.nginx.org/Install)
