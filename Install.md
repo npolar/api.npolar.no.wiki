@@ -67,10 +67,8 @@ The API is now served by Unicorn on port `9000`
 
 Now, what you want is to make sure that init script is run on reboot.
 
-On Debian/Ubuntu
-``` sh
-sudo update-rc.d api.npolar.no defaults
-```
+On Debian/Ubuntu: `sudo update-rc.d api.npolar.no defaults`
+On CentOS: `chkconfig --add api.npolar.no`
 
 ### 6. Run via nginx
 Firstoff, [install nginx](http://wiki.nginx.org/Install)
