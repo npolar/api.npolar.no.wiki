@@ -43,11 +43,11 @@ use Npolar::Auth::Authorizer, {
 `Npolar::Auth::Couch`
 
 ``` json
-{ "id": "datacenter-sysadmin", "type": "group", "systems": ["api"], "roles": { "api": ["sysadmin"]}}
+{"_id":"api-sysadmin","id":"api-sysadmin","type":"group","systems":["api"],"roles":{"api":["sysadmin"]}}
+
 ```
 
 ``` json
-{ "id": "user1", "type": "person", "groups": ["datacenter-sysadmin"],
-"roles": {"system2": ["reader"],"system3": ["editor"]}, "userPassword": "SSHA1"
-}
+{"_id":"username1","id":"username1","email":"username1@npolar.no","name":"User One","type":"person","groups":["datacentre-staff","api-sysadmin"],"roles":{"api":["reader"]},"dn":"uid=11389,cn=users,dc=polarresearch,dc=org","ssha_password":"#"}
+
 ```
