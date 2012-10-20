@@ -27,12 +27,15 @@ map "/gcmd" do
     run Npolar::Api::Core.new(Gcmd::Concept.new, :storage => Npolar::Storage::Couch.new("gcmd_concept"))
   end
 end
+```
+
 Test that you get an empty collection (`[]`) with
 ```json
 $ curl -XGET http://api.npolar.no/gcmd/concept/.json
 []
 ```
-Note that Npolar::Storage::Couch.new("gcmd_concept") only works if you set the environmental variable, as explained in [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration).
+
+Note that the convenient `Npolar::Storage::Couch.new("gcmd_concept")` only works if you set the `NPOLAR_API_COUCHDB` environmental variable, as explained in [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration).
 
 Hint
 ```
