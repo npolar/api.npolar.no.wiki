@@ -5,8 +5,6 @@ We assume that the API runs on https://api.example.com, CouchDB on https://couch
 
 Collection URI: "/gcmd/concept"
 
-## First
-
 ### ~/.netrc
 ```json
 machine api.example.com login username1 password password1
@@ -19,8 +17,7 @@ $ curl -kn -X PUT https://couchdb.example.com:6984/gcmd_concept
 {"ok":true}
 ```
 
-## Second
-
+### /gcmd/concept
 ```ruby
 #config.ru for the API on api.example.com
 map "/gcmd" do
@@ -28,6 +25,11 @@ map "/gcmd" do
     run Npolar::Api::Core.new(Gcmd::Concept.new, :storage => Npolar::Storage::Couch.new("gcmd_concept"))
   end
 end
+Test that you get an empty collection (`[]`) with
+```json
+$ curl -XGET http://api.npolar.no/gcmd/concept/.json
+[]
+```
 
 Hint
 ```
