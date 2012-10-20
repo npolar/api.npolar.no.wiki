@@ -33,5 +33,6 @@ $ curl -XGET http://api.npolar.no/gcmd/concept/.json
 
 Hint
 ```
-ssh api@example.com (or `ssh example.com` with you regular user and do `sudo su - api`")
+ssh api@api.example.com 
 ```
+... or `ssh api.example.com` with you regular user and do `sudo su - api` to change to the `api` user
