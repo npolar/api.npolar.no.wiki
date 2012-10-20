@@ -46,6 +46,16 @@ ssh api@api.example.com
 ### Auth
 For authentication and authorization, we are going to use the [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer) with a CouchDB user database.
 
+Add Authorizer
 
--d '{"_id":"username1","id":"username1","email":"username1@example.com",
-"name":"User One","type":"person", "roles":{"gcmd":["editor"]}, "userPassword": "#######"}'
+```ruby
+    use Npolar::Rack::Authorizer, { :auth => Npolar::Auth::Couch.new("api_user"), :system => "gcmd",
+      :except? => lambda {|request| ["GET", "HEAD"].include? request.request_method }
+    }
+    run Npolar::Api::Core.new(Gcmd::Concept.new, :storage => Npolar::Storage::Couch.new("gcmd_concept"))
+```
+
+Add `gcmd` to your user's roles like this (excerpt):
+```json
+"roles":{"gcmd":["editor"]}
+```
