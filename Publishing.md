@@ -29,4 +29,4 @@ Enjoy :)
 * [https://api.example.com/gcmd/concept/006b1ea6-222d-4740-b220-03886d49cd81.json](http://api.npolar.no/gcmd/concept/006b1ea6-222d-4740-b220-03886d49cd81.json)
 
 **JSONP**
-*[https://api.example.com/gcmd/concept/.json?limit=10&callback=jsfx&q=test](http://api.npolar.no/gcmd/concept/.json?limit=10&callback=jsfx&q=test)
+* [https://api.example.com/gcmd/concept/.json?limit=10&callback=jsfx&q=test](http://api.npolar.no/gcmd/concept/.json?limit=10&callback=jsfx&q=test)
