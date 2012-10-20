@@ -30,6 +30,7 @@ Test that you get an empty collection (`[]`) with
 $ curl -XGET http://api.npolar.no/gcmd/concept/.json
 []
 ```
+Note that Npolar::Storage::Couch.new("gcmd_concept") only works if you set the environmental variable, as explained in [Configuration].
 
 Hint
 ```
