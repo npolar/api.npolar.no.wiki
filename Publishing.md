@@ -1,11 +1,13 @@
 A guide to publishing a new API with CouchDB storage
 
 Our new API is a intended as a JSONP backend for autocomplete searches of GCMD Concepts (Keywords).
+
 We assume that the API runs on https://api.example.com, CouchDB on https://couchdb.example.com:6984 
 
 Collection URI: "/gcmd/concept"
 
 ### ~/.netrc
+For convenient [curl](http://curl.haxx.se/)ing, add the following to your `chmod 600`'ed `~/.netrc`
 ```json
 machine api.example.com login username1 password password1
 machine couchdb.example.com login username2 password password2
@@ -30,7 +32,7 @@ Test that you get an empty collection (`[]`) with
 $ curl -XGET http://api.npolar.no/gcmd/concept/.json
 []
 ```
-Note that Npolar::Storage::Couch.new("gcmd_concept") only works if you set the environmental variable, as explained in [Configuration].
+Note that Npolar::Storage::Couch.new("gcmd_concept") only works if you set the environmental variable, as explained in [Configuration](https://github.com/npolar/api.npolar.no/wiki/Configuration).
 
 Hint
 ```
