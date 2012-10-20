@@ -4,7 +4,7 @@ Our new API is a intended as a JSONP backend for autocomplete searches of GCMD C
 
 We assume that the API runs on https://api.example.com, CouchDB on https://couchdb.example.com:6984 
 
-Collection: "/gcmd/concept"
+Collection: https://api.example.com/gcmd/concept
 
 ### ~/.netrc (for curl)
 For convenient [curl](http://curl.haxx.se/) usage, add the following to your `chmod 600`'ed `~/.netrc`
@@ -45,3 +45,7 @@ ssh api@api.example.com
 
 ### Auth
 For authentication and authorization, we are going to use the [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer) with a CouchDB user database.
+
+
+-d '{"_id":"username1","id":"username1","email":"username1@example.com",
+"name":"User One","type":"person", "roles":{"gcmd":["editor"]}, "userPassword": "#######"}'
