@@ -1,19 +1,19 @@
-A guide to publishing a new API with CouchDB storage
+A guide to publishing a new API endpoint with CouchDB storage
 
 Our new API is a intended as a JSONP backend for autocomplete searches of GCMD Concepts (Keywords).
 
 We assume that the API runs on https://api.example.com, CouchDB on https://couchdb.example.com:6984 
 
-Collection URI: "/gcmd/concept"
+Collection: "/gcmd/concept"
 
-### ~/.netrc
-For convenient [curl](http://curl.haxx.se/)ing, add the following to your `chmod 600`'ed `~/.netrc`
+### ~/.netrc (for curl)
+For convenient [curl](http://curl.haxx.se/) usage, add the following to your `chmod 600`'ed `~/.netrc`
 ```json
 machine api.example.com login username1 password password1
 machine couchdb.example.com login username2 password password2
 ```
 
-### Create CouchDB
+### Create CouchDB database
 ```json
 $ curl -kn -X PUT https://couchdb.example.com:6984/gcmd_concept
 {"ok":true}
@@ -39,3 +39,6 @@ Hint
 ssh api@api.example.com 
 ```
 ... or `ssh api.example.com` with you regular user and do `sudo su - api` to change to the `api` user
+
+### Auth
+For authentication and authorization, we are going to use the [Authorizer](https://github.com/npolar/api.npolar.no/wiki/Authorizer) with a CouchDB user database.
