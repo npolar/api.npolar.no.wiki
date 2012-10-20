@@ -12,3 +12,7 @@ Create data collection
 ```
 ### Step 3
 Publish collection
+```sh
+$ curl -nX POST http://localhost:9393/gcmd/concept/.json -d@/tmp/gcmd-concepts.json -H "Content-Type: application/json"
+```
+**Warning**: All sorts of bad things will happen if you omit the `Content-Type: application/json` header.
