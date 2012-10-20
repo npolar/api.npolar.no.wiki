@@ -16,7 +16,7 @@ $ ./bin/gcmd_concepts_to_json > ~/.gcmd/concepts/7.0/gcmd-concepts.json
 ### Step 3
 Publish collection using the APIs support for multi-document POSTing:
 ```sh
-$ curl -nkX POST http://api.npolar.no/gcmd/concept/.json -d @/home/api/.gcmd/concepts/7.0/gcmd-concepts.json -H "Content-Type: application/json"
+$ curl -nkX POST https://api.example.com/gcmd/concept/.json -d @/home/api/.gcmd/concepts/7.0/gcmd-concepts.json -H "Content-Type: application/json"
 POSTed 10292 documents
 ```
 **Warning**: All sorts of bad things will happen if you omit the `Content-Type: application/json` header.
@@ -25,7 +25,7 @@ POSTed 10292 documents
 Enjoy :)
 
 **JSON**
-[http://api.example.com/gcmd/concept/.json?limit=10](http://api.npolar.no/gcmd/concept/.json?limit=10)
-
+[https://api.example.com/gcmd/concept/.json?limit=10](http://api.npolar.no/gcmd/concept/.json?limit=10)
+[https://api.example.com/gcmd/concept/006b1ea6-222d-4740-b220-03886d49cd81.json](http://api.npolar.no/gcmd/concept/006b1ea6-222d-4740-b220-03886d49cd81.json)
 **JSONP**
-[http://api.example.com/gcmd/concept/.json?limit=10&callback=jsfx&q=test](http://api.npolar.no/gcmd/concept/.json?limit=10&callback=jsfx&q=test)
+[https://api.example.com/gcmd/concept/.json?limit=10&callback=jsfx&q=test](http://api.npolar.no/gcmd/concept/.json?limit=10&callback=jsfx&q=test)
