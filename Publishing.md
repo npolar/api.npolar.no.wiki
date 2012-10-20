@@ -15,6 +15,6 @@ machine couchdb.example.com login username2 password password2
 
 ### Create CouchDB
 ```bash
-$ curl -kn -X PUT https://dbmaster.data.npolar.no:6984/gcmd_concept
+$ curl -kn -X PUT https://couchdb.example.com:6984/gcmd_concept
 {"ok":true}
 ```
