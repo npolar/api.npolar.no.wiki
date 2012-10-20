@@ -1,5 +1,7 @@
 As Step 1 in the [Publishing](https://github.com/npolar/api.npolar.no/wiki/Publishing) guide, here's how you might create a brand new API endpoint.
 
+We assume that the API will run on https://api.example.com, CouchDB on https://couchdb.example.com:6984 
+
 ### ~/.netrc (for curl)
 For convenient [curl](http://curl.haxx.se/) usage, add the following to your `chmod 600`'ed `~/.netrc`
 ```json
