@@ -10,3 +10,10 @@ Assign roles in a system using a Hash with an Array or roles:
 curl -nXPUTs http://api.example.com/user/user1.json -d@user1.json
 {"_id":"user1","_rev":"1-1e35b2e11307a8102629968599e532bb","id":"user1","email":"user1@example.com","name":"User One","type":"person","groups":["group1","group2"],"roles":{"system1":["editor"],"system2":["editor"]},"ssha_password":"***************************************************"}
 ```
+### ~/.netrc (for curl)
+The above [curl](http://curl.haxx.se/) command works with the `-n` switch, pulling passwords from
+your `chmod 600`'ed `~/.netrc`
+```json
+machine api.example.com login username1 password password1
+machine couchdb.example.com login username2 password password2
+```
