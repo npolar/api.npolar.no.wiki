@@ -8,9 +8,9 @@ Our new API is a intended as a JSONP backend for autocomplete searches of GCMD C
 [Setup a new API](https://github.com/npolar/api.npolar.no/wiki/New-CouchDB-API) (storage and authorization) 
 
 ### Step 2
-Create data collection 
+Create data collection
 ```bash
-$ ./bin/gcmd_concepts_to_json > ~/.gcmd/concepts/7.0/gcmd-concepts.json
+$ ./bin/gcmd_concepts_to_json > ~/.gcmd/concepts/7.0/gcmd-concepts.json # takes a few seconds
 
 ```
 (Case you wonder, this binary is bundled into the API `bin` folder via the [Ruby GCMD library](https://github.com/npolar/gcmd))
