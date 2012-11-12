@@ -2,13 +2,6 @@ As Step 1 in the [Publishing](https://github.com/npolar/api.npolar.no/wiki/Publi
 
 We assume that the API will run on https://api.example.com, CouchDB on https://couchdb.example.com:6984 
 
-### ~/.netrc (for curl)
-For convenient [curl](http://curl.haxx.se/) usage, add the following to your `chmod 600`'ed `~/.netrc`
-```json
-machine api.example.com login username1 password password1
-machine couchdb.example.com login username2 password password2
-```
-
 ### Create CouchDB database
 ```json
 $ curl -kn -X PUT https://couchdb.example.com:6984/gcmd_concept
