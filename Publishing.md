@@ -2,6 +2,8 @@ A guide to publishing a dataset into a new API endpoint
 
 Our new API is a intended as a JSONP backend for autocomplete searches of GCMD Concepts (Keywords).
 
+### Step 0
+[Create API user](https://github.com/npolar/api.npolar.no/wiki/New-API-User)
 ### Step 1
 [Setup a new API](https://github.com/npolar/api.npolar.no/wiki/New-CouchDB-API) (storage and authorization) 
 
