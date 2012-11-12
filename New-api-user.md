@@ -1,4 +1,7 @@
+As Step 0 in the [Publishing](https://github.com/npolar/api.npolar.no/wiki/Publishing) guide, here's how you create a new API user
+
 You need a user with the role **sysadmin** for the system **api** to create/modify users.
+(This means that the **first** sysadmin user needs to be injected into your user storage directly.)
 
 Passwords are stored salted, Base64-encoded, SHA1-hashed in
 `ssha_password`.
