@@ -1,6 +1,18 @@
 ## Requirements
-* Linux
+* Linux (or *BSD)
 * Ruby >= 1.9.3 (preferably via [RVM](https://rvm.io/rvm/install/#explained))
+
+Here's how you might install Ruby
+``` sh
+curl -L https://get.rvm.io | bash -s stable
+echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bashrc
+source ~/.bashrc
+rvm requirements # Important: Install additional dependencies through your Linux package manager
+rvm list known
+rvm install 1.9.3-head
+```
+
+
 
 ## Development
 Just do
@@ -23,16 +35,10 @@ sudo useradd -m -G users,wheel -s /bin/bash api
 ```
 
 ### 2. Install Ruby 1.9.3-head via RVM
-``` sh
-sudo su - api && cd ~
-curl -L https://get.rvm.io | bash -s stable
-echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bashrc
-source ~/.bashrc
-rvm requirements # Important: Install additional dependencies through your Linux package manager
-rvm list known
-rvm install 1.9.3-head
-```
+See above, remember to become "api" first
+  sudo su - api && cd ~
 
+check your ruby like this
 ``` sh
 [api@machine ~]$ which ruby
 ~/.rvm/rubies/ruby-1.9.3-head/bin/ruby
