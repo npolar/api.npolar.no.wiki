@@ -1,0 +1,14 @@
+### Best practice
+1. Publish API description, like https://github.com/npolar/api.npolar.no/blob/master/seed/service/project-api.json
+```javascript
+$ curl -niXPUT https://api.npolar.no/service/project-api
+-H "Content-Type: application/json"
+-d@seed/service/project-api.json
+```
+2. Create JSON schema, like https://github.com/npolar/api.npolar.no/blob/master/schema/project.json
+3. Create model, like https://github.com/npolar/api.npolar.no/blob/master/lib/project.rb
+5. Restart API
+```
+$ sudo su - api
+# service api restart
+```
