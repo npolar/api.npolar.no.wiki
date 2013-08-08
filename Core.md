@@ -22,3 +22,28 @@ $ curl -XPOST -H "Content-Type: foo/bad" http://localhost:9393/metadata/dataset
 HTTP/1.1 415 Unsupported Media Type
 {"error":{"status":415,"reason":"Unsupported Media Type","explanation":"This API endpoint does not accept documents in 'bad' format, acceptable POST formats are: 'json'"}}
 ```
+
+
+## Configuration
+
+### Formats and accepts
+Specify available outgoing formats (using `:formats`) and accepted incoming formats (using `:accepts`):
+
+``` ruby
+map "/metadata/dataset" do
+  storage = Npolar::Storage::Couch.new(config_reader.call("metadata_storage.json"))
+  run Npolar::Api::Core.new({:storage => storage,
+    :formats=>["atom", "dif", "iso", "json", "solr", "xml"]},
+    :accepts => ["dif", "json", "xml"]
+  )
+end
+
+```
+
+### Methods
+
+Use `:methods` to configure allowed HTTP verbs. Create a bullet-proof read-only API, by allowing only GET and HEAD. 
+
+``` ruby
+run Npolar::Api::Core.new(nil, {:storage => storage, :methods => ["HEAD", "GET"]) 
+```
