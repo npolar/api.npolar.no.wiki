@@ -1,5 +1,4 @@
-## Document API
-
+### Document API
 Examples for [/dataset](http://api.npolar.no/dataset/) API (discovery level metadata about a dataset)
 * http://api.npolar.no/dataset/025b82e5-4a5a-558f-b021-17c1a60f0922.json
 * http://api.npolar.no/dataset/025b82e5-4a5a-558f-b021-17c1a60f0922.dif
