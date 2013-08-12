@@ -7,9 +7,8 @@ Here's how you might install Ruby
 curl -L https://get.rvm.io | bash -s stable
 echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bashrc
 source ~/.bashrc
-rvm requirements # Important: Install additional dependencies through your Linux package manager
-rvm list known
-rvm install 1.9.3-head
+#rvm list known
+rvm install 1.9.3
 ```
 
 
