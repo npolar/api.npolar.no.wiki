@@ -8,7 +8,7 @@ run Npolar::Api::Core.new(nil, { :storage => storage })
 ```
 
 ### JSON Schema
-`[Npolar::Validation::MultiJsonSchemaValidator](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/validation/multi_json_schema_validator.rb)` provides JSON schema validation using multiple schemas
+[Npolar::Validation::MultiJsonSchemaValidator](https://github.com/npolar/api.npolar.no/blob/master/lib/npolar/validation/multi_json_schema_validator.rb) provides JSON schema validation using multiple schemas
 
 ```ruby
 require "hashie"
