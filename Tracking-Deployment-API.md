@@ -7,7 +7,7 @@ curl -knXPUT http://api:9393/service/tracking-deployment-api -H "Content-Type: a
 Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-deployment-api.json )
 
 #### Polar bears
-Create tagging seed
+Create tagging seed: [polarbear_tagging-2013-09-13.csv](https://github.com/npolar/api.npolar.no/blob/2212d5262d99a97d890831939394a2925a97e1a2/seed/tracking/deployment/polarbear_tagging-2013-09-13.csv)
 ```sh
 $ ./bin/npolar_csv_to_json seed/tracking/deployment/polarbear_tagging-2013-09-13.csv > seed/tracking/deployment/polarbear-deployment-2013-09-13.json
 ```
