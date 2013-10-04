@@ -16,5 +16,7 @@ $ ./bin/npolar_csv_to_json seed/tracking/deployment/polarbear_tagging-2013-09-13
 ```sh
 curl -iknXPOST http://api:9393/tracking/deployment?overwrite=true -H "Content-Type: application/json" -d@seed/tracking/deployment/polarbear-deployment-2013-09-13.json
 ```
-
-Migrate
+Migration 0
+```sh
+./bin/npolar_api_migrator http://api:9393/tracking/deployment TrackingDeploymentMigration0 --really > /dev/null
+```
