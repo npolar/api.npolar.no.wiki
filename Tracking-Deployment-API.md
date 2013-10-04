@@ -17,7 +17,9 @@ $ ./bin/npolar_csv_to_json seed/tracking/deployment/polarbear_tagging-2013-09-13
  curl -niX POST https://api.npolar.no/tracking/deployment -H "Content-Type: application/json" -d@seed/tracking/deployment/polarbear-deployment-2013-09-13.json
 ```
 
-#### [Migration 0](https://github.com/npolar/api.npolar.no/blob/ab0f3e788599c9167470486ee4189e75c2ec2ab4/migration/tracking_deployment_migration0.rb)Migration 0
+#### Migration 0
+
+See [tracking_deployment_migration0.rb](https://github.com/npolar/api.npolar.no/blob/ab0f3e788599c9167470486ee4189e75c2ec2ab4/migration/tracking_deployment_migration0.rb)
 
 ```sh
 ./bin/npolar_api_migrator https://api.npolar.no/tracking/deployment TrackingDeploymentMigration0 --really > /dev/null
