@@ -9,7 +9,7 @@ Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npol
 #### Polar bears
 Create tagging seed
 ```sh
-$ ./bin/npolar_csv_to_json seed/tracking/polarbear_tagging-2013-09-13.csv > seed/tracking/deployment/polarbear-deployment-2013-09-13.json
+$ ./bin/npolar_csv_to_json seed/tracking/deployment/polarbear_tagging-2013-09-13.csv > seed/tracking/deployment/polarbear-deployment-2013-09-13.json
 ```
 
 #### Initital POST
