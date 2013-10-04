@@ -1,4 +1,4 @@
-[/tracking/deployment](http://api.npolar.no/tracking/deployment/?q=)
+[http://api.npolar.no/tracking/deployment](http://api.npolar.no/tracking/deployment/?q=)
 ### Create service
 ```sh
 curl -nXPUT couchdb:5984/tracking_deployment
