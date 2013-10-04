@@ -1,9 +1,10 @@
+[/tracking/deployment](http://api.npolar.no/tracking/deployment)
 ## Create service
 ```bash
 curl -knXPUT couchdb:5984/tracking_deployment
 curl -knXPUT http://api:9393/service/tracking-deployment-api -H "Content-Type: application/json" -d@seed/service/tracking-deployment-api.json
 ```
-Service seed [tracking-deployment-api.json ](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-deployment-api.json )
+Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-deployment-api.json )
 
 ## Polar bears
 Create tagging seed
