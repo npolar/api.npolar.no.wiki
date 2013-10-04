@@ -9,9 +9,8 @@ Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npol
 #### Polar bears
 Create tagging seed
 ```sh
-$ ./bin/npolar_csv_to_json seed/tracking/polarbear_tagging-2013-09-13.csv -  '{"object":"Polar bear", "id": "$uuid", "species": "Ursus maritimus", "technology": "ARGOS", "vendor": "telonics.com", "sensors": ["temperature_index","movement_60s","movement_24h"], "terminated":"" }' > seed/tracking/polarbear_tagging-2013-09-13.json
+$ ./bin/npolar_csv_to_json seed/tracking/polarbear_tagging-2013-09-13.csv > seed/tracking/deployment/polarbear-deployment-2013-09-13.json
 ```
-
 
 #### Initital POST
 ```sh
