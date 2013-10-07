@@ -1,11 +1,16 @@
 [http://api.npolar.no/tracking/deployment](http://api.npolar.no/tracking/deployment/?q=)
-### Create service
+
+### Create database
 ```sh
 curl -nXPUT couchdb:5984/tracking_deployment
+```
+### Create service
+```sh
 curl -nXPUT https://api.npolar.no/service/tracking-deployment-api -H "Content-Type: application/json" -d@seed/service/tracking-deployment-api.json
 ```
 Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-deployment-api.json )
 
+### POST data
 #### Polar bears
 Create tagging seed: [polarbear_tagging-2013-09-13.csv](https://github.com/npolar/api.npolar.no/blob/2212d5262d99a97d890831939394a2925a97e1a2/seed/tracking/deployment/polarbear_tagging-2013-09-13.csv)
 ```sh
