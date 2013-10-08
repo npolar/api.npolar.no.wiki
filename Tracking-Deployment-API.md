@@ -2,17 +2,19 @@
 
 ### Create database
 ```sh
-curl -nXPUT couchdb:5984/tracking_deployment
+$ curl -nXPUT couchdb:5984/tracking_deployment
 ```
 
-### Create and prepare search index
+### Create search index
 ```sh
+$ curl PUT localhost:9200/global
+$ curl PUT localhost:9200/global/tracking/_mapping -d@search/elasticsearch/mapping/tracking.json
 ```
-Mapping:
+Mapping: https://github.com/npolar/api.npolar.no/blob/
 
 ### Create service
 ```sh
-curl -nXPUT https://api.npolar.no/service/tracking-deployment-api -H "Content-Type: application/json" -d@seed/service/tracking-deployment-api.json
+$ curl -nXPUT https://api.npolar.no/service/tracking-deployment-api -H "Content-Type: application/json" -d@seed/service/tracking-deployment-api.json
 ```
 Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-deployment-api.json )
 
