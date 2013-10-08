@@ -4,6 +4,12 @@
 ```sh
 curl -nXPUT couchdb:5984/tracking_deployment
 ```
+
+### Create and prepare search index
+```sh
+```
+Mapping:
+
 ### Create service
 ```sh
 curl -nXPUT https://api.npolar.no/service/tracking-deployment-api -H "Content-Type: application/json" -d@seed/service/tracking-deployment-api.json
