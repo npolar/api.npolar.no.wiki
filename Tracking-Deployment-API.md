@@ -21,9 +21,9 @@ Service seed: [tracking-deployment-api.json ](https://github.com/npolar/api.npol
 
 ### Publish data
 #### Polar bears
-Create tagging seed: [polarbear_tagging-2013-09-13.csv](https://github.com/npolar/api.npolar.no/blob/2212d5262d99a97d890831939394a2925a97e1a2/seed/tracking/deployment/polarbear_tagging-2013-09-13.csv)
+Create tagging seed: [polarbear_tagging-2013-09-13.tsv](https://github.com/npolar/api.npolar.no/blob/master/seed/tracking/deployment/polarbear_tagging-2013-09-13.tsv)
 ```sh
-$ ./bin/npolar_csv_to_json seed/tracking/deployment/polarbear_tagging-2013-09-13.csv > seed/tracking/deployment/polarbear-deployment-2013-09-13.json
+$ ./bin/npolar_csv_to_json seed/tracking/deployment/polarbear_tagging-2013-09-13.tsv > seed/tracking/deployment/polarbear-deployment-2013-09-13.json
 ```
 
 ##### Initital POST
