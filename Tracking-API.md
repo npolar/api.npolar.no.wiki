@@ -5,10 +5,14 @@ Production: [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 ```sh
 $ curl -knXPUT https://dbmaster.data.npolar.no:6984/tracking
 ```
-### Create search index core
-
+### Create search index (Solr core)
+Enter Solr home and duplicate an existing core, and then symlink to the tracking schema.xml
 ```sh
-
+# cd /srv/dbmaster.data.npolar.no/solr/home
+# rsync -avP collection1/ tracking
+# cd /srv/dbmaster.data.npolar.no/solr/home/tracking/conf
+# rm -f schema.xml && ln -s /srv/api.npolar.no/search/solr/tracking/schema.xml 
+# service tomcat7 restart
 ```
 
 ### Create service
