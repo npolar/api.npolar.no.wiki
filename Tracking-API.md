@@ -18,6 +18,7 @@ Enter Solr home and duplicate an existing core, and then symlink to the tracking
 ### Create service
 ```sh
 $ curl -nXPUT https://api.npolar.no/service/tracking-api -H "Content-Type: application/json" -d@seed/service/tracking-api.json
+# service api restart
 ```
 Service seed: [tracking-api.json](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-api.json )
 
