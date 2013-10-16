@@ -1,10 +1,7 @@
 Production: [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 
-
-First position
-* [platform 74772](http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+asc&filter-valid=true&filter-platform=74772&limit=1)
-Last position
-* [platform 74772](http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+desc&filter-valid=true&filter-platform=74772&limit=1)
+Queries
+* [First](http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+desc&filter-valid=true&filter-platform=74772&limit=1&format=csv&fields=positioned,latitude,longitude,technology,program,platform,object,individual) / [last](http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+desc&filter-valid=true&filter-platform=74772&limit=1&format=csv&fields=positioned,latitude,longitude,technology,program,platform,object,individual) position
 
 ### Create database
 
