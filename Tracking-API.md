@@ -1,5 +1,10 @@
 Production: [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 
+
+First position
+* http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+asc&filter-valid=true&filter-platform=74772&limit=1
+Last position
+* http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+desc&filter-valid=true&filter-platform=74772&limit=1
 ### Create database
 
 ```sh
