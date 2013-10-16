@@ -3,7 +3,7 @@ Production: [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 ### Create database
 
 ```sh
-$ curl -nXPUT couchdb:5984/tracking
+$ curl -knXPUT https://dbmaster.data.npolar.no:6984/tracking
 ```
 ### Create search index core
 
