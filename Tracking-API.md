@@ -27,5 +27,11 @@ Service seed: [tracking-api.json](https://github.com/npolar/api.npolar.no/blob/m
 
 ### Publish data
 ```sh
+# First - the source bundle
+argos sources /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | curl -kniX POST http://api.npolar.no/source?overwrite=true -d@- -H "Content-Type: application/json"
+# Second the actual data
 argos parse /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | npolar_api -d@- http://api.npolar.no/tracking
 ```
+* http://api.npolar.no/source/?q=&filter-bundle=94dbce910a168a6706e7399b01750dd2e4681a66
+* http://api.npolar.no/tracking/?q=&filter-source=104ff21be2ff8a95f53a7ccae38075f2385f64df
+* http://api.npolar.no/tracking/?q=&filter-source=48b479f842e84838367ced28162b173463e4650e
