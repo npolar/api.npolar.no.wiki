@@ -26,3 +26,6 @@ $ curl -nXPUT https://api.npolar.no/service/tracking-api -H "Content-Type: appli
 Service seed: [tracking-api.json](https://github.com/npolar/api.npolar.no/blob/master/seed/service/tracking-api.json )
 
 ### Publish data
+```sh
+argos parse /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | npolar_api -d@- http://api.npolar.no/tracking
+```
