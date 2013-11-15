@@ -16,5 +16,6 @@ $ cat search/elasticsearch/mapping/editlog.json | curl -nXPUT dbmaster.data.npol
 
 ### Create service
 ```sh
-$ 
+$ cat seed/service/editlog-api.json | curl -niXPUT https://api.npolar.no/service/editlog-api -H "Content-Type: application/json" -d@-
+
 ```
