@@ -1,5 +1,10 @@
 Production: [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 
+The /tracking API contains position and sensor data collected by the Norwegian Polar Institute since 1989.
+* [Metadata on data.npolar.no](https://data.npolar.no/dataset/7e19e1eb-83ac-46b4-8b3a-befb860efe38)
+* [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
+* [[Tracking API Publish Data]]
+
 Queries
 * [First](http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+asc&filter-valid=true&filter-platform=74772&limit=1&format=csv&fields=positioned,latitude,longitude,technology,program,platform,object,individual) / [last](http://api.npolar.no/tracking/?q=&start=0&limit=25&sort=positioned+desc&filter-valid=true&filter-platform=74772&limit=1&format=csv&fields=positioned,latitude,longitude,technology,program,platform,object,individual) position (for platform [74772](http://api.npolar.no/tracking/deployment/?q=&filter-platform=74772)) -- as CSV
 
@@ -28,9 +33,10 @@ Service seed: [tracking-api.json](https://github.com/npolar/api.npolar.no/blob/m
 ### Publish data
 ```sh
 # First - the source bundle
-argos sources /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | curl -kniX POST http://api.npolar.no/source?overwrite=true -d@- -H "Content-Type: application/json"
+argos-ruby source /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | curl -kniX POST http://api.npolar.no/source?overwrite=true -d@- -H "Content-Type: application/json"
 # Second the actual data
-argos parse /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | npolar_api -d@- http://api.npolar.no/tracking
+argos-ruby /mnt/datasets/Tracking/ARGOS/ArgosData/2013/2013-01 | npolar_api -d@- http://api.npolar.no/tracking
+
 ```
 * http://api.npolar.no/source/?q=&filter-bundle=94dbce910a168a6706e7399b01750dd2e4681a66
 * http://api.npolar.no/tracking/?q=&filter-source=104ff21be2ff8a95f53a7ccae38075f2385f64df
