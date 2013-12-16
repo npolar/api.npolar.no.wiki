@@ -7,21 +7,32 @@ Publishing tracking data consists of 3 steps:
 2. Update the **deployment** metadata (linking species and individuals to tracking platform id)
 3. Publish the actual tracking data
 
-## Argos data
+## Argos 
+
+```sh
+ch@birkafjell:~$ argos-ruby --action=source --level=info /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01 
+I, [2013-12-16T21:22:30.747794 #5712]  INFO -- : Unfolded 4316 ARGOS DS position and sensor messages into 9373 new documents source:bb1e02a80430531b1eed6536d04e3ba9707d603c /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt
+I, [2013-12-16T21:22:35.254928 #5712]  INFO -- : Parsed 4316 Argos DIAG segments sha1:16842c1c1b906e394ace99babae0d07c0047996b /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt
+I, [2013-12-16T21:22:35.454843 #5712]  INFO -- : Unique DIAG messages: 4313 sha1: 16842c1c1b906e394ace99babae0d07c0047996b /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt
+I, [2013-12-16T21:22:35.561385 #5712]  INFO -- : Documents (Σcount): 13686, sources: 2 (ds: 1, diag: 1), bundle: f63f859ecb1340e84d71cf5522faf25453d64334, glob: /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*
+```
 ```json
-$ argos-ruby --action=source --level=debug /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01 
-D, [2013-12-16T21:20:31.819633 #5704] DEBUG -- : /home/ch/github.com/argos-ruby/bin/argos-ruby {:format=>"json", :action=>"source", :level=>0, :dest=>nil, :filter=>nil}
-D, [2013-12-16T21:20:31.820167 #5704] DEBUG -- : ********************************************************************************
-D, [2013-12-16T21:20:31.832951 #5704] DEBUG -- : Parsing ARGOS DS file /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt source:bb1e02a80430531b1eed6536d04e3ba9707d603c (6101291 bytes)
-D, [2013-12-16T21:20:35.170505 #5704] DEBUG -- : Parsed 4316 Argos DS messages into Argos::Ds Array
-D, [2013-12-16T21:20:35.173066 #5704] DEBUG -- : 4316 / 4316 messages contained measurements
-I, [2013-12-16T21:20:36.689265 #5704]  INFO -- : Unfolded 4316 ARGOS DS position and sensor messages into 9373 new documents source:bb1e02a80430531b1eed6536d04e3ba9707d603c /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt
-D, [2013-12-16T21:20:37.121951 #5704] DEBUG -- : ********************************************************************************
-D, [2013-12-16T21:20:37.139264 #5704] DEBUG -- : Parsing Argos DIAG file /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt sha1:16842c1c1b906e394ace99babae0d07c0047996b (3124600 bytes)
-I, [2013-12-16T21:20:41.172986 #5704]  INFO -- : Parsed 4316 Argos DIAG segments sha1:16842c1c1b906e394ace99babae0d07c0047996b /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt
-I, [2013-12-16T21:20:41.369194 #5704]  INFO -- : Unique DIAG messages: 4313 sha1: 16842c1c1b906e394ace99babae0d07c0047996b /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt
-I, [2013-12-16T21:20:41.465313 #5704]  INFO -- : Documents (Σcount): 13686, sources: 2 (ds: 1, diag: 1), bundle: f63f859ecb1340e84d71cf5522faf25453d64334, glob: /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*
-[{"id":"bb1e02a80430531b1eed6536d04e3ba9707d603c","technology":"argos","collection":"tracking","type":"ds","programs":[9660],"platforms":[2165,2166,2167,2170,2174,2178,2182,2183,2186,2188,8569,8572,8573,9694,9696,10621,10783],"start":"2007-01-01T00:10:09Z","stop":"2007-01-31T23:56:40Z","north":83.856,"east":48.934,"south":57.908,"west":-134.513,"latitude_mean":79.197,"longitude_mean":15.795,"filename":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt","filesize":6101291,"messages":4316,"filter":null,"size":9373,"glob":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*","bundle":"f63f859ecb1340e84d71cf5522faf25453d64334","total":13686},{"id":"16842c1c1b906e394ace99babae0d07c0047996b","technology":"argos","collection":"tracking","type":"diag","programs":[],"platforms":[2165,2166,2167,2170,2174,2178,2182,2183,2186,2188,8569,8572,8573,9694,9696,10621,10783],"start":"2006-11-01T02:29:37Z","stop":"2007-01-31T23:56:40Z","north":83.856,"east":141.397,"south":0.0,"west":-134.513,"latitude_mean":78.812,"longitude_mean":17.254,"filename":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt","filesize":3124600,"messages":4313,"filter":null,"size":4313,"multiplicates":["65af8b2c41bda9af94f4100076ab187a2c3ae62a","6fafd51165c50102dc44ec54e0cc8d0171aa0e36","0f59fd67ffad20ecfaa4298f265ba1206c110887"],"glob":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*","bundle":"f63f859ecb1340e84d71cf5522faf25453d64334","total":13686}]
+[{"id":"bb1e02a80430531b1eed6536d04e3ba9707d603c",
+"technology":"argos",
+"collection":"tracking",
+"type":"ds",
+"programs":[9660],
+"platforms":[2165,2166,2167,2170,2174,2178,2182,2183,2186,2188,8569,8572,8573,9694,9696,10621,10783],
+"start":"2007-01-01T00:10:09Z",
+"stop":"2007-01-31T23:56:40Z",
+"north":83.856,"east":48.934,"south":57.908,"west":-134.513,"latitude_mean":79.197,"longitude_mean":15.795,"filename":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt","filesize":6101291,"messages":4316,"filter":null,"size":9373,"glob":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*","bundle":"f63f859ecb1340e84d71cf5522faf25453d64334","total":13686},{"id":"16842c1c1b906e394ace99babae0d07c0047996b","technology":"argos","collection":"tracking","type":"diag","programs":[],"platforms":[2165,2166,2167,2170,2174,2178,2182,2183,2186,2188,8569,8572,8573,9694,9696,10621,10783],"start":"2006-11-01T02:29:37Z",
+"stop":"2007-01-31T23:56:40Z","north":83.856,"east":141.397,"south":0.0,"west":-134.513,
+"latitude_mean":78.812,
+"longitude_mean":17.254,
+"filename":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt",
+"filesize":3124600,
+"messages":4313,"filter":null,"size":4313,"multiplicates":["65af8b2c41bda9af94f4100076ab187a2c3ae62a","6fafd51165c50102dc44ec54e0cc8d0171aa0e36","0f59fd67ffad20ecfaa4298f265ba1206c110887"],
+"glob":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*","bundle":"f63f859ecb1340e84d71cf5522faf25453d64334","total":13686}]
 
 ```
 
