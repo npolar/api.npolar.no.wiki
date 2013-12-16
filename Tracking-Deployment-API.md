@@ -1,5 +1,6 @@
 Production: [http://api.npolar.no/tracking/deployment](http://api.npolar.no/tracking/deployment/?q=)
 
+## Data
 ### Polar bears
 Create tagging seed: [polarbear_tagging-2013-09-13.tsv](https://github.com/npolar/api.npolar.no/blob/master/seed/tracking/deployment/polarbear_tagging-2013-09-13.tsv)
 ```sh
@@ -19,6 +20,7 @@ $ ./bin/npolar_api_migrator https://api.npolar.no/tracking/deployment TrackingDe
 $ ./bin/npolar_api_migrator https://api.npolar.no/tracking/deployment TrackingDeploymentMigration1 --really > /dev/null
 ```
 
+## Deploy
 ### Create database
 
 ```sh
