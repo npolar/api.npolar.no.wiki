@@ -1,6 +1,9 @@
 Production: [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 
 The /tracking API contains position and sensor data collected by the Norwegian Polar Institute since 1989.
+
+Important: Before publishing data into /tracking, make sure to update that the [Tracking Deployment API] with tagging metadata (linking tracking platform ids with species and individual). Also, make sure to publish the source data into /source.
+
 * [Metadata on data.npolar.no](https://data.npolar.no/dataset/7e19e1eb-83ac-46b4-8b3a-befb860efe38)
 * [http://api.npolar.no/tracking](http://api.npolar.no/tracking/?q=)
 * [[Tracking API Publish Data]]
