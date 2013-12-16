@@ -17,23 +17,103 @@ I, [2013-12-16T21:22:35.454843 #5712]  INFO -- : Unique DIAG messages: 4313 sha1
 I, [2013-12-16T21:22:35.561385 #5712]  INFO -- : Documents (Σcount): 13686, sources: 2 (ds: 1, diag: 1), bundle: f63f859ecb1340e84d71cf5522faf25453d64334, glob: /mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*
 ```
 ```json
-[{"id":"bb1e02a80430531b1eed6536d04e3ba9707d603c",
-"technology":"argos",
-"collection":"tracking",
-"type":"ds",
-"programs":[9660],
-"platforms":[2165,2166,2167,2170,2174,2178,2182,2183,2186,2188,8569,8572,8573,9694,9696,10621,10783],
-"start":"2007-01-01T00:10:09Z",
-"stop":"2007-01-31T23:56:40Z",
-"north":83.856,"east":48.934,"south":57.908,"west":-134.513,"latitude_mean":79.197,"longitude_mean":15.795,"filename":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt","filesize":6101291,"messages":4316,"filter":null,"size":9373,"glob":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*","bundle":"f63f859ecb1340e84d71cf5522faf25453d64334","total":13686},{"id":"16842c1c1b906e394ace99babae0d07c0047996b","technology":"argos","collection":"tracking","type":"diag","programs":[],"platforms":[2165,2166,2167,2170,2174,2178,2182,2183,2186,2188,8569,8572,8573,9694,9696,10621,10783],"start":"2006-11-01T02:29:37Z",
-"stop":"2007-01-31T23:56:40Z","north":83.856,"east":141.397,"south":0.0,"west":-134.513,
-"latitude_mean":78.812,
-"longitude_mean":17.254,
-"filename":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt",
-"filesize":3124600,
-"messages":4313,"filter":null,"size":4313,"multiplicates":["65af8b2c41bda9af94f4100076ab187a2c3ae62a","6fafd51165c50102dc44ec54e0cc8d0171aa0e36","0f59fd67ffad20ecfaa4298f265ba1206c110887"],
-"glob":"/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*","bundle":"f63f859ecb1340e84d71cf5522faf25453d64334","total":13686}]
+[
+  {
+    "id": "bb1e02a80430531b1eed6536d04e3ba9707d603c",
+    "technology": "argos",
+    "collection": "tracking",
+    "type": "ds",
+    "programs": [
+      9660
+    ],
+    "platforms": [
+      2165,
+      2166,
+      2167,
+      2170,
+      2174,
+      2178,
+      2182,
+      2183,
+      2186,
+      2188,
+      8569,
+      8572,
+      8573,
+      9694,
+      9696,
+      10621,
+      10783
+    ],
+    "start": "2007-01-01T00:10:09Z",
+    "stop": "2007-01-31T23:56:40Z",
+    "north": 83.856,
+    "east": 48.934,
+    "south": 57.908,
+    "west": -134.513,
+    "latitude_mean": 79.197,
+    "longitude_mean": 15.795,
+    "filename": "/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_2_DB_DS.txt",
+    "filesize": 6101291,
+    "messages": 4316,
+    "filter": null,
+    "size": 9373,
+    "parser": "argos-ruby-1.0.2.dev",
+    "glob": "/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*",
+    "bundle": "f63f859ecb1340e84d71cf5522faf25453d64334",
+    "total": 13686
+  },
+  {
+    "id": "16842c1c1b906e394ace99babae0d07c0047996b",
+    "technology": "argos",
+    "collection": "tracking",
+    "type": "diag",
+    "programs": [
 
+    ],
+    "platforms": [
+      2165,
+      2166,
+      2167,
+      2170,
+      2174,
+      2178,
+      2182,
+      2183,
+      2186,
+      2188,
+      8569,
+      8572,
+      8573,
+      9694,
+      9696,
+      10621,
+      10783
+    ],
+    "start": "2006-11-01T02:29:37Z",
+    "stop": "2007-01-31T23:56:40Z",
+    "north": 83.856,
+    "east": 141.397,
+    "south": 0.0,
+    "west": -134.513,
+    "latitude_mean": 78.812,
+    "longitude_mean": 17.254,
+    "filename": "/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/CD-ROM_2362_1_01_1_DB_DIAG.txt",
+    "filesize": 3124600,
+    "messages": 4313,
+    "filter": null,
+    "size": 4313,
+    "parser": "argos-ruby-1.0.2.dev",
+    "multiplicates": [
+      "65af8b2c41bda9af94f4100076ab187a2c3ae62a",
+      "6fafd51165c50102dc44ec54e0cc8d0171aa0e36",
+      "0f59fd67ffad20ecfaa4298f265ba1206c110887"
+    ],
+    "glob": "/mnt/datasets/Tracking/ARGOS/archive/2007/2007-01/**/*",
+    "bundle": "f63f859ecb1340e84d71cf5522faf25453d64334",
+    "total": 13686
+  }
+]
 ```
 
 ***
