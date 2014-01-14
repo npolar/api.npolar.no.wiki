@@ -8,9 +8,11 @@ Production: [http://api.npolar.no/tracking/deployment](http://api.npolar.no/trac
 ~/github.com/api.npolar.no/seed/tracking/deployment$ cat argos-program-10660.tsv | npolar_csv_to_json | npolar_api https://api.npolar.no/tracking/deployment -d@-
 ```
 
-### Eva Fuglei
-cat eva_fuglei.csv | npolar_csv_to_json | npolar_api https://api.npolar.no/tracking/deployment
+### Svalbard rock ptarmigans
+cat argos-program-14660.tsv | npolar_csv_to_json | npolar-api /tracking/deployment -d@-
 
+### Arctic foxes
+....
 
 ### Polar bears
 Create tagging seed: [polarbear_tagging-2013-09-13.tsv](https://github.com/npolar/api.npolar.no/blob/master/seed/tracking/deployment/polarbear_tagging-2013-09-13.tsv)
