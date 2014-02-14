@@ -1,1 +1,0 @@
-**All approved Svalbard names as CSV, only certain fields** http://api.npolar.no/placename/?q=&filter-location=Svalbard&filter-approved=true&fields=ident,title,origin,definition&format=csv&limit=99999
