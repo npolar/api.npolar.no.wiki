@@ -1,8 +1,8 @@
 ## Transmitters
 
 Q. How do I retrieve a complete list of transmitters, including when it was started?
-A. Use the [Tracking Deployment API]. Example:
-* [Polar bear deployments](http://api.npolar.no/tracking/deployment/?q=&filter-object=Polar+bear&format=csv&fields=platform,technology,individual,deployed,terminated&sort=platform,deployed&limit=9999)
+
+A. Use the [[Tracking Deployment API]], for example [Polar bear deployments CSV](http://api.npolar.no/tracking/deployment/?q=&filter-object=Polar+bear&format=csv&fields=platform,technology,individual,deployed,terminated&sort=platform,deployed&limit=9999)
 
 ## Argos
 
