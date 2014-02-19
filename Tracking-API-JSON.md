@@ -1,6 +1,6 @@
-The [[Tracking API]] stores data as [JSON](http://json.org) with one document per message. Here's an example: http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4
+The [[Tracking API]] stores data as [JSON](http://json.org) with one document per message. Here's an example: http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4 
 
-### Tracking fields
+### Tracking specific fields
 **latitude** -39.667 Latitude in decimal degrees [-90..90]
 
 **longitude** 176.896 Longitude in decimal degrees [-180..180]
@@ -23,6 +23,11 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 
 **deployment** "https://api.npolar.no/tracking/deployment/b3ee10bc-319d-11e3-b961-005056ad0004",
 
+**warn**  
+"sensors-count-mismatch",
+"missing-or-invalid-terminated-date"
+
+**parser** "argos-ruby-1.0.5",
  
 ### Argos fields 
 **program** Argos program number
@@ -42,16 +47,10 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 "technology": "argos",
 "type": "ds",
 "location": "file:///mnt/datasets/Tracking/ARGOS/archive/2007/2007-03/CD-ROM_2362_1_01_2_DB_DS.txt",
-"warn": [
-"sensors-count-mismatch",
-"missing-or-invalid-terminated-date"
-],
-"parser": "argos-ruby-1.0.5",
 "id": "d9657422e4f7b378e8046999f5065026b0eac1f4",
 "bundle": "ae5942e838326f85f528e48de25af9997ba6551e",
 "collection": "tracking",
 "measured-isodate": "2007-03-08",
-"base": "https://api.npolar.no",
 "individual": "7737",
 "object": "Polar bear",
 "species": "Ursus maritimus",
@@ -60,10 +59,9 @@ null
 ],
 "deployed": "1989-03-25T12:00:00Z"
 }
-acbbb8ab3a6dac625775dcf32371d7db9ecd9603
 
 
-### API fields
+### Generic API fields
 **id, _id** Identifier (UUID)
 **_rev** Revision
 **created_by**
@@ -73,3 +71,4 @@ acbbb8ab3a6dac625775dcf32371d7db9ecd9603
 "updated_by": "conrad",
 "created": "2014-02-08T18:13:28Z",
 "created_by": "conrad",
+"base": "https://api.npolar.no",
