@@ -67,12 +67,21 @@ null
 
 ### Generic API fields
 **id, _id** Identifier (UUID)
+
 **_rev** Revision
+
 **created_by**
+
 **updated_by**
+
 "edit": "https://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4",
+
 "updated": "2014-02-08T18:13:28Z",
+
 "updated_by": "conrad",
+
 "created": "2014-02-08T18:13:28Z",
+
 "created_by": "conrad",
+
 "base": "https://api.npolar.no",
