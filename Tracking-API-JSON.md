@@ -1,5 +1,6 @@
-The [[Tracking API]] stores data as [JSON](http://json.org) with one document per message. Here's an example: http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4 
+The [[Tracking API]] stores data as [JSON](http://json.org) with one document per message.
 
+Example JSON document: http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4 
 
 ### Tracking specific fields
 **latitude** -39.667 Latitude in decimal degrees [[-90..90](http://api.npolar.no/tracking/?q=&filter-latitude=-90..90)]
@@ -8,9 +9,9 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 
 **altitude** Altitude in m,
 
-**technology** Tracking technology ("[argos](http://api.npolar.no/tracking/?q=&filter-technology=argos)"|"iridium")
+**technology** Tracking technology ("[argos](http://api.npolar.no/tracking/?q=&filter-technology=argos)"|"[iridium](http://api.npolar.no/tracking/?q=&filter-technology=iridium)")
 
-**type** Input data type, for Argos this is "ds"|"diag"
+**type** Input data type, for Argos this is "[ds](http://api.npolar.no/tracking/?q=&filter-type=ds)"|"diag(http://api.npolar.no/tracking/?q=&filter-type=diag)"
 
 **platform** The platform identifier, ie. the tracking device id
 
