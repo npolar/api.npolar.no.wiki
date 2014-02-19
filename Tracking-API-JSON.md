@@ -17,20 +17,31 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 
 **positioned** ISO 8601 timestamp of position, eg. "2007-03-08T20:44:13Z",
 
-"sensor_data":  decimal or hex
+**sensor_data**  decimal or hex
+
+**source** "https://api.npolar.no/source/80468c06cb8e51fb86ae949dda995c515a3485ef",
+
+**deployment** "https://api.npolar.no/tracking/deployment/b3ee10bc-319d-11e3-b961-005056ad0004",
+
  
 ### Argos fields 
 **program** Argos program number
+
 **lines** Argos message line count 
+
 **sensors** Argos sensor count,
+
 **satellite** "M",
+
 **lc** Location class {"0","1","2","3","A","B","G","Z"}
+
 "headers": 12,
+
 "identical": 1,
+
 "technology": "argos",
 "type": "ds",
 "location": "file:///mnt/datasets/Tracking/ARGOS/archive/2007/2007-03/CD-ROM_2362_1_01_2_DB_DS.txt",
-"source": "https://api.npolar.no/source/80468c06cb8e51fb86ae949dda995c515a3485ef",
 "warn": [
 "sensors-count-mismatch",
 "missing-or-invalid-terminated-date"
@@ -47,7 +58,6 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 "principalInvestigator": [
 null
 ],
-"deployment": "https://api.npolar.no/tracking/deployment/b3ee10bc-319d-11e3-b961-005056ad0004",
 "deployed": "1989-03-25T12:00:00Z"
 }
 acbbb8ab3a6dac625775dcf32371d7db9ecd9603
