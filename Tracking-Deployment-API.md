@@ -1,10 +1,14 @@
-Production: [http://api.npolar.no/tracking/deployment](http://api.npolar.no/tracking/deployment/?q=)
+The [Tracking Deployment API](http://api.npolar.no/tracking/deployment/?q=) contains metadata about tracking device deployments:
+* When was a device `deployed` and `terminated`?
+* What kind of `object` is it? Which `species`? Which `individual`?
+* What tracking `technology` was used?
+* What is the `platform` (device identifier)?
 
 ## Data
 
 ### [Ivory gulls](http://api.npolar.no/editlog/c26f683c-e21f-42a1-b749-977315176a5c)
 
-```sh
+```shus
 ~/github.com/api.npolar.no/seed/tracking/deployment$ cat argos-program-10660.tsv | npolar_csv_to_json | npolar_api https://api.npolar.no/tracking/deployment -d@-
 ```
 
