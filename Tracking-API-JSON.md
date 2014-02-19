@@ -19,6 +19,8 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 
 **sensor_data**  decimal or hex
 
+**bundle** 
+
 **source** "https://api.npolar.no/source/80468c06cb8e51fb86ae949dda995c515a3485ef",
 
 **deployment** "https://api.npolar.no/tracking/deployment/b3ee10bc-319d-11e3-b961-005056ad0004",
@@ -28,6 +30,9 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 "missing-or-invalid-terminated-date"
 
 **parser** "argos-ruby-1.0.5",
+
+"measured-isodate": "2007-03-08" Only in search
+
  
 ### Argos fields 
 **program** Argos program number
@@ -50,7 +55,6 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 "id": "d9657422e4f7b378e8046999f5065026b0eac1f4",
 "bundle": "ae5942e838326f85f528e48de25af9997ba6551e",
 "collection": "tracking",
-"measured-isodate": "2007-03-08",
 "individual": "7737",
 "object": "Polar bear",
 "species": "Ursus maritimus",
