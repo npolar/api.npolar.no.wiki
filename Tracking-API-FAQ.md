@@ -1,3 +1,13 @@
+**Get one message per day?**
+Use `group=measured-isodate`
+
+**Get last known position?**
+Use [group=platform&sort=measured+desc](http://api.nolar.no/tracking/?q=&group=platform&sort=measured+desc).
+
+You can easily refine this by making sure the data contains positions (filter-latitude=-90..90), and by requesting just the fields you want:
+[Last known position CSV](http://api.nolar.no/tracking/?q=&group=platform&fields=measured,latitude,longitude,object,individual,platform&filter-latitude=-90..90&format=csv)
+
+
 ## Transmitters
 **What is being tracked?**
 The movements of polar animals and other objects like buoys and expedition vessels.
