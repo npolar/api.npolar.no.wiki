@@ -1,4 +1,4 @@
-* [Service metadata](http://api.npolar.no/service/tracking-deployment-api)
+* [Service metadata](http://api.npolar.no/service/tracking-deployment-api) for the [[Tracking Deployment API]]
 
 ### [Ivory gulls](http://api.npolar.no/editlog/c26f683c-e21f-42a1-b749-977315176a5c)
 
