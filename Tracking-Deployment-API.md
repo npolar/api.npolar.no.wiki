@@ -4,5 +4,6 @@ The [Tracking Deployment API](http://api.npolar.no/tracking/deployment/?q=) cont
 * What tracking `technology` was used?
 * What is the `platform` (device identifier)?
 
+Theres a tight coupling to the tracking api on save...
 ## FAQ
 ** What does `terminated` mean**
