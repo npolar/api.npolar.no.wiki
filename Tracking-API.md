@@ -2,9 +2,10 @@ The [Tracking](http://api.npolar.no/tracking/?q=) API contains position and sens
 
 ### Example queries
 **Get last known position?**
-Use [group=platform](http://api.nolar.no/tracking/?q=&group=platform).
+Use [group=platform&sort=measured+desc](http://api.nolar.no/tracking/?q=&group=platform&sort=measured+desc).
 
-You probably want to refine this by making sure the data contains positions: http://api.nolar.no/tracking/?q=&group=platform&fields=measured,latitude,longitude,object,individual,platform&filter-latitude=-90..90&format=csv
+You probably want to refine this by making sure the data contains positions, and by requesting just the fields you want:
+[Last known position CSV](http://api.nolar.no/tracking/?q=&group=platform&fields=measured,latitude,longitude,object,individual,platform&filter-latitude=-90..90&format=csv)
 
 
 ### More information
