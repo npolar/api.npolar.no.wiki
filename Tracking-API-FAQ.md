@@ -1,5 +1,7 @@
 ## Transmitters
-
+**What is being tracked?**
+The movements of polar animals and other objects like buoys and expedition vessels.
+For details on each individual transmitter, see the Tracking Deployment API
 Q. How do I retrieve a complete list of transmitters, including when it was started?
 
 A. Use the [[Tracking Deployment API]], for example [Polar bear deployments CSV](http://api.npolar.no/tracking/deployment/?q=&filter-object=Polar+bear&format=csv&fields=platform,technology,individual,deployed,terminated&sort=platform,deployed&limit=9999)
