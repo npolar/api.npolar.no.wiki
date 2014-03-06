@@ -47,18 +47,20 @@ Q. the first sensor data column should provide with information from a temperatu
 http://api.npolar.no/tracking/deployment/a670226c-8a78-42a2-9309-9ab987780ea6
 
 
-Q. Why do sensor data sometimes contain more values?
+**Q. Why do sensor data sometimes contain more values?**
+
 A. In the original Argos data, the number of sensor data varies, more than it should, ie. sometimes a large number og sensor data is present, while only (e.g.) 3 is expected.
 Notice that the "warn" field contains "sensors-count-mismatch" if the reported (in the Argos message) number of "sensors" is different from the actual sensor count (the number of itmes in "sensor_data")
 
-Q. Is it possible to remove data with wrong sensor count?
+**Q. Is it possible to remove data with wrong sensor count?**
+
 A. Yes, supplying a query like
 http://api.npolar.no/tracking/?filter-sensors=3&filter--warn=sensors-count-mismatch&q=&format=
 
 
 
+**Why are some individuals missing?**
 
-Q. Why is some individuals missing?
 A. The Tracking API consists of the original Argos data (where only the "platform" (PTT) is present),
 combined with tagging data from the Norwegian Polar Institue, found in the Tracking Deployment API,
 where "species", tagging date ("deployed") and "individual" is found.
