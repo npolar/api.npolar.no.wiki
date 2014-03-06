@@ -4,18 +4,14 @@ The JSON documents share a common structure, but details vary between different 
 ### Examples
 * [**Argos DS**](http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4) (type = ds)
 * [**Argos DIAG**](http://api.npolar.no/tracking/0272f3ed05490d3aa1f8e494802e2a2f53c662b5) (`type`= diag)
+* [**Argos XML**] (coming)
 
 ### Common fields
 The best positions are stored in the "latitude" and "longitude" fields
-@todo Marker for positioning method (in a sense already there via "type" now "ds" or "diag")
 
 **latitude** -39.667 Latitude in decimal degrees [[-90..90](http://api.npolar.no/tracking/?q=&filter-latitude=-90..90)]
 
 **longitude** 176.896 Longitude in decimal degrees [[-180..180](http://api.npolar.no/tracking/?q=&filter-longitude=-180..180)]
-
-**latitude2** 
-
-**longitude2**
 
 **altitude** Altitude in m,
 
@@ -46,7 +42,12 @@ The best positions are stored in the "latitude" and "longitude" fields
 "measured-isodate": "2007-03-08" Only in search
 
  
-### Argos fields 
+### Argos fields
+
+**latitude2** Alternative latitude
+
+**longitude2** Alternative latitude
+ 
 **program** Argos program number
 
 **lines** Argos message line count 
