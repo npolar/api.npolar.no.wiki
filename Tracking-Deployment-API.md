@@ -5,6 +5,6 @@ The [Tracking Deployment API](http://api.npolar.no/tracking/deployment/?q=) cont
 * What tracking `technology` was used?
 * What is the `platform` identifier?
 * Which sensors are attached to the platform?
-* Who is vendor for the platform and which model is it?
+* Who is `vendor` for the `platform` and which model is it?
 
 
