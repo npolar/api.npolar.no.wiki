@@ -1,6 +1,9 @@
 The [[Tracking API]] stores data as [JSON](http://json.org) with one document per message.
 
-Example JSON document: http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4 
+The JSON documents share a common structure, but details vary between different tracking technologies.
+### Examples
+* [**Argos DS**](http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4) (type = ds)
+* [**Argos DIAG**](http://api.npolar.no/tracking/0272f3ed05490d3aa1f8e494802e2a2f53c662b5) (`type`= diag)
 
 ### Tracking specific fields
 The best positions are stored in the "latitude" and "longitude" fields
