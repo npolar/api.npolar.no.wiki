@@ -3,9 +3,16 @@ The [[Tracking API]] stores data as [JSON](http://json.org) with one document pe
 Example JSON document: http://api.npolar.no/tracking/d9657422e4f7b378e8046999f5065026b0eac1f4 
 
 ### Tracking specific fields
+The best positions are stored in the "latitude" and "longitude" fields
+@todo Marker for positioning method (in a sense already there via "type" now "ds" or "diag")
+
 **latitude** -39.667 Latitude in decimal degrees [[-90..90](http://api.npolar.no/tracking/?q=&filter-latitude=-90..90)]
 
 **longitude** 176.896 Longitude in decimal degrees [[-180..180](http://api.npolar.no/tracking/?q=&filter-longitude=-180..180)]
+
+**latitude2** 
+
+**longitude2**
 
 **altitude** Altitude in m,
 
