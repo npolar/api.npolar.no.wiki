@@ -1,6 +1,7 @@
 The [service](http://api.npolar.no/service) API is used to create new APIs.
 
 ### JSON API (best practice)
+0. Create database and setup [[Search indexing]]
 1. Publish API configuration ([schema](https://github.com/npolar/api.npolar.no/blob/master/schema/api.json)), like https://github.com/npolar/api.npolar.no/blob/master/seed/service/project-api.json
 ```javascript
 $ curl -niXPUT https://api.npolar.no/service/project-api
@@ -14,4 +15,3 @@ $ curl -niXPUT https://api.npolar.no/service/project-api
 $ sudo su - api
 # service api restart
 ```
-6. [[Search indexing]]
