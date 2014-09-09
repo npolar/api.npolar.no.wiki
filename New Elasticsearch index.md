@@ -1,3 +1,6 @@
+Indexing Elasticsearch is done via a CouchDB river:
+* https://github.com/elasticsearch/elasticsearch-river-couchdb
+
 ## Create index
 
 ```json
@@ -13,6 +16,7 @@ curl -XDELETE 'elastic.example.com:9200/_river/polarbear
 ```json
 curl -XPUT http://elastic.example.com:9200/polarbear/_mapping/interaction -d@search/elasticsearch/mapping/polarbear/interaction.json
 ```
+
 
 Create river
 ============
