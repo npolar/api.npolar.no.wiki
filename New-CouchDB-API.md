@@ -1,4 +1,4 @@
-This pages documents **manual**configuration, **not recommended** for most endpoints.
+This pages documents **manual** configuration, **not recommended** for most endpoints.
 See [New-API](New-API) for how to setup a JSON API.
 
 As Step 1 in the [Publishing](https://github.com/npolar/api.npolar.no/wiki/Publishing) guide, here's how you might create a brand new API endpoint.
