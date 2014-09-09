@@ -22,7 +22,7 @@ Create river
 ============
 
 ```json
-curl -XPUT 'elastic.example.com:9200/_river/polarbear/_meta' -d '{
+curl -XPUT 'elastic.example.com:9200/_river/polarbear_river/_meta' -d '{
     "type" : "couchdb",
     "couchdb" : {
         "host" : "elastic.example.com",
