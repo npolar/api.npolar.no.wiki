@@ -14,3 +14,4 @@ $ curl -niXPUT https://api.npolar.no/service/project-api
 $ sudo su - api
 # service api restart
 ```
+6. [Search engine indexing]
