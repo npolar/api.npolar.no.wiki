@@ -10,7 +10,7 @@ $ curl -XPUT http://elastic.example.com:9200/polarbear -d@search/elasticsearch/i
 ## Create mapping (and index **type**)
 
 ```json 
-curl -XDELETE 'elastic.example.com:9200/_river/polarbear
+curl -XDELETE 'elastic.example.com:9200/_river/polarbear_river
 ```
 
 ```json
