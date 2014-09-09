@@ -1,19 +1,7 @@
 ## Create index
 
 ```json
-$ curl -XPUT http://elastic.example.com:9200/polarbear -d '{
-    "index" : {
-        "analysis" : {
-            "analyzer" : {
-                "default" : {
-                    "type" : "keyword",
-                    "tokenizer" : "standard",
-                    "filter" : ["standard", "asciifolding"]
-                }
-            }
-        }
-    }
-}'
+$ curl -XPUT http://elastic.example.com:9200/polarbear -d@search/elasticsearch/index/standard.json
 ```
 
 ## Create mapping
