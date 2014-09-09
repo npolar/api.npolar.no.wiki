@@ -10,7 +10,7 @@ $ curl -XPUT http://elastic.example.com:9200/polarbear -d@search/elasticsearch/i
 ## Create mapping (and index **type**)
 
 ```json 
-curl -XDELETE 'elastic.example.com:9200/_river/polarbear_river
+curl -XDELETE 'elastic.example.com:9200/_river/polarbear_interaction_river
 ```
 
 ```json
@@ -22,11 +22,11 @@ Create river
 ============
 
 ```json
-curl -XPUT 'elastic.example.com:9200/_river/polarbear_river/_meta' -d '{
+curl -XPUT 'elastic.example.com:9200/_river/polarbear_interaction_river/_meta' -d '{
     "type" : "couchdb",
     "couchdb" : {
         "host" : "elastic.example.com",
-        "port" : 6984,
+        "port" : 5984,
         "db" : "polarbear_interaction",
         "filter" : null
     },
