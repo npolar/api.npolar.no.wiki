@@ -19,7 +19,7 @@ sudo apt-get install git libxml2-dev libxslt-dev
 
 ``` sh
 curl -L https://get.rvm.io | bash -s stable --autolibs=enabled --ruby=2.1
-
+source ~/.bashrc # Load RVM path info into the terminal
 ```
 
 ### ENV
