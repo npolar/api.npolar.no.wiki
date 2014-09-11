@@ -9,8 +9,8 @@ First, install [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable),
 sudo apt-get install git libxml2-dev libxslt-dev openjdk-7-jre
 
 ```
-Java is required only if you want [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
-) search.
+Java (openjdk*) is required only if you want [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
+) search. For automatic indexing of CouchDB-backed APIs, install the [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb).
 
 ## Development
 ### Ruby (via RVM)
@@ -18,8 +18,6 @@ Java is required only if you want [Elasticsearch](http://www.elasticsearch.org/g
 ``` sh
 curl -L https://get.rvm.io | bash -s stable --autolibs=enabled --ruby=2.1
 source ~/.bashrc # Load RVM path info into the terminal
-
-gem install bundler # Install bundler to enable gemset installations
 ```
 
 ### ENV
@@ -31,14 +29,14 @@ echo 'export NPOLAR_API_ELASTICSEARCH=elasticsearch.example.com' >> ~/.bashrc
 
 ### Sources
 ```sh
-git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone
+git clone https://github.com/npolar/api.npolar.no.git
+# git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone, requires .ssh key
 cd api.npolar.no
 cp config/ldap.json_dist config/ldap.json # && nano ldap.json
 bundle install
 rspec
-shotgun -d # http://localhost:9393
+shotgun # http://localhost:9393
 ```
-
 ## Production
 Overview
 * Use [nginx](http://nginx.org/) + [Unicorn](http://unicorn.bogomips.org/)
@@ -72,7 +70,6 @@ For automatic startup on boot, do
 ```sh
 sudo update-rc.d api.npolar.no defaults
 ```
-
 (On CentOS: `chkconfig --add api.npolar.no`)
 
 
