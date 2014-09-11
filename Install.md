@@ -4,17 +4,15 @@ Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/s
 
 ## Server software
 ``` sh
-sudo apt-get install git libxml2-dev libxslt-dev openjdk-7-jre
-
+sudo apt-get install git openjdk-7-jre
 ```
 * [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable) installation
 * [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb) (for automatic indexing of CouchDB-backed APIs)
 * [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html) installation
 OpenLDAP (for LDAP-backed authorization)
 ```sh
-apt-get install ldap-utils slapd
+apt-get install slapd ldap-utils
 ```
-
 ## Development
 ### Ruby (via RVM)
 
@@ -23,6 +21,16 @@ curl -L https://get.rvm.io | bash -s stable --autolibs=enabled --ruby=2.1
 source ~/.bashrc # Load RVM path info into the terminal
 ```
 
+### Sources
+```sh
+sudo apt-get install git libxml2-dev libxslt-dev 
+git clone https://github.com/npolar/api.npolar.no.git
+# git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone, requires .ssh key
+cd api.npolar.no
+cp config/ldap.json_dist config/ldap.json # && nano ldap.json
+bundle install
+rspec
+```
 ### ENV
 ``` sh
 echo 'export NPOLAR_API_COUCHDB=https://username:password@couchdb.example.com:6984' >> ~/.bashrc
@@ -30,14 +38,8 @@ echo 'export NPOLAR_API_ELASTICSEARCH=elasticsearch.example.com' >> ~/.bashrc
 
 ```
 
-### Sources
-```sh
-git clone https://github.com/npolar/api.npolar.no.git
-# git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone, requires .ssh key
-cd api.npolar.no
-cp config/ldap.json_dist config/ldap.json # && nano ldap.json
-bundle install
-rspec
+**Start API**
+```
 shotgun # http://localhost:9393
 ```
 ## Production
