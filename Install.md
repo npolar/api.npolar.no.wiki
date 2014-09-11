@@ -7,11 +7,10 @@ Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/s
 sudo apt-get install git libxml2-dev libxslt-dev openjdk-7-jre
 
 ```
-* [CouchDB installation](https://launchpad.net/~couchdb/+archive/ubuntu/stable)
-* [Elasticsearch installation](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
+* [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable) installation
 * [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb) (for automatic indexing of CouchDB-backed APIs)
-
-For LDAP-backed authorization, install OpenLDAP
+* [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html) installation
+OpenLDAP (for LDAP-backed authorization)
 ```sh
 apt-get install ldap-utils slapd
 ```
