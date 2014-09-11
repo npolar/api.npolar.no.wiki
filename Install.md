@@ -1,25 +1,15 @@
 After finishing the installation outlined below, you can setup a [new API](New API).
 
-## Server software
 Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/server) 14.04 LTS.
 
-**CouchDB**
-
-[CouchDB installation](https://launchpad.net/~couchdb/+archive/ubuntu/stable)
-
-**Linux dependencies**
+## Server software
 ``` sh
 sudo apt-get install git libxml2-dev libxslt-dev openjdk-7-jre
 
 ```
-Java (openjdk* above) is needed for Elasticsearch.
-
-**Elasticsearch**
-
-[Elasticsearch installation](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
-) search.
-
-For automatic indexing of CouchDB-backed APIs, install the [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb).
+* [CouchDB installation](https://launchpad.net/~couchdb/+archive/ubuntu/stable)
+* [Elasticsearch installation](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
+* [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb) (for automatic indexing of CouchDB-backed APIs)
 
 For LDAP-backed authorization, install OpenLDAP
 ```sh
