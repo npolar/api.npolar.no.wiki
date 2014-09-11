@@ -37,9 +37,9 @@ echo 'export NPOLAR_API_COUCHDB=https://username:password@couchdb.example.com:69
 echo 'export NPOLAR_API_ELASTICSEARCH=elasticsearch.example.com' >> ~/.bashrc
 
 ```
-
 **Start API**
 ```
+cd ~/api.npolar.no
 shotgun # http://localhost:9393
 ```
 ## Production
