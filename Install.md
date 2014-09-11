@@ -24,8 +24,8 @@ source ~/.bashrc # Load RVM path info into the terminal
 
 ### ENV
 ``` sh
-echo 'export NPOLAR_API_COUCHDB=https://username:password@couchdb.example.com:6984' >> .bashrc
-echo 'export NPOLAR_API_ELASTICSEARCH=elasticsearch.example.com' >> .bashrc
+echo 'export NPOLAR_API_COUCHDB=https://username:password@couchdb.example.com:6984' >> ~/.bashrc
+echo 'export NPOLAR_API_ELASTICSEARCH=elasticsearch.example.com' >> ~/.bashrc
 
 ```
 
