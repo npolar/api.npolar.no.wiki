@@ -1,18 +1,16 @@
-# Npolar::Api installation
-
 After finishing the installation outlined below, you can setup a [new API](New API).
 
 ## Fundamentals
 Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/server) 14.04 LTS.
 
-First, install [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable)
-and [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
-), then do
+First, install [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable), then do
 
 ``` sh
-sudo apt-get install git libxml2-dev libxslt-dev
+sudo apt-get install git libxml2-dev libxslt-dev openjdk-7-jre
 
 ```
+Java is required only if you want [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html
+) search.
 
 ## Development
 ### Ruby (via RVM)
