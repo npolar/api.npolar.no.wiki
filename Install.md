@@ -11,7 +11,6 @@ sudo apt-get install git openjdk-7-jre
 * [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html) installation
 * OpenLDAP (for LDAP-backed authorization): `apt-get install slapd ldap-utils`
 
-```
 ## Development
 ### Ruby (via RVM)
 
