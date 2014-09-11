@@ -9,7 +9,8 @@ sudo apt-get install git openjdk-7-jre
 * [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable) installation
 * [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb) (for automatic indexing of CouchDB-backed APIs)
 * [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html) installation
-* OpenLDAP (for LDAP-backed authorization): `apt-get install slapd ldap-utils`
+* OpenLDAP (for LDAP-backed authorization):
+  `sudo apt-get install slapd ldap-utils`
 
 ## Development
 ### Ruby (via RVM)
