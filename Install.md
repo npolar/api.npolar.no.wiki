@@ -3,14 +3,22 @@ After finishing the installation outlined below, you can setup a [new API](New A
 Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/server) 14.04 LTS.
 
 ## Server software
-``` sh
-sudo apt-get install git openjdk-7-jre
-```
 * [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable) installation
 * [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb) (for automatic indexing of CouchDB-backed APIs)
 * [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html) installation
-* OpenLDAP (for LDAP-backed authorization):
+* LDAP (e.g. OpenLDAP):
   `sudo apt-get install slapd ldap-utils`
+```
+# Java and Git
+sudo apt-get install git openjdk-7-jre
+# CouchDB
+sudo apt-get install couchdb 
+# Elasticsearch
+sudo apt-get install elasticsearch
+sudo /usr/share/elasticsearch/bin/plugin --install mobz/elasticsearch-head
+sudo /usr/share/elasticsearch/bin/plugin --install elasticsearch/elasticsearch-river-couchdb/2.3.0
+sudo service elasticsearch restart
+```
 
 ## Development
 ### Ruby (via RVM)
