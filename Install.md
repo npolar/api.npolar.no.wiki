@@ -1,7 +1,6 @@
 After finishing the installation outlined below, you can setup a [new API](New API).
 
 Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/server) 14.04 LTS.
-
 ## Server software
 * [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable) installation
 * [CouchDB River Plugin](https://github.com/elasticsearch/elasticsearch-river-couchdb) (for automatic indexing of CouchDB-backed APIs)
@@ -14,6 +13,9 @@ sudo apt-get install git openjdk-7-jre
 # CouchDB
 sudo apt-get install couchdb 
 # Elasticsearch
+wget -qO - http://packages.elasticsearch.org/GPG-KEY-elasticsearch | sudo apt-key add -
+echo "deb http://packages.elasticsearch.org/elasticsearch/1.3/debian stable main" >> /etc/apt/sources.list.d/elasticesearch
+sudo apt-get update && apt-get install elasticsearch
 sudo apt-get install elasticsearch
 sudo /usr/share/elasticsearch/bin/plugin --install mobz/elasticsearch-head
 sudo /usr/share/elasticsearch/bin/plugin --install elasticsearch/elasticsearch-river-couchdb/2.3.0
