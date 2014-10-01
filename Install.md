@@ -16,7 +16,8 @@ sudo apt-get install couchdb
 wget -qO - http://packages.elasticsearch.org/GPG-KEY-elasticsearch | sudo apt-key add -
 echo "deb http://packages.elasticsearch.org/elasticsearch/1.3/debian stable main" >> /etc/apt/sources.list.d/elasticesearch
 sudo apt-get update && apt-get install elasticsearch
-sudo apt-get install elasticsearch
+sudo update-rc.d elasticsearch defaults 95 10
+sudo /etc/init.d/elasticsearch start
 sudo /usr/share/elasticsearch/bin/plugin --install mobz/elasticsearch-head
 sudo /usr/share/elasticsearch/bin/plugin --install elasticsearch/elasticsearch-river-couchdb/2.3.0
 sudo service elasticsearch restart
