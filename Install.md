@@ -24,6 +24,12 @@ sudo service elasticsearch restart
 ```
 
 ## Development
+
+### curl
+```sh
+sudo apt-get install curl
+```
+
 ### Ruby (via RVM)
 
 ``` sh
