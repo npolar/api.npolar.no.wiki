@@ -25,11 +25,15 @@ Configuration is done via environmental variables, run
 ``./bin/npolar-api-configure`` setup these. The tool will create a `config/env` file and add a `source` of this file to `~/.bashrc`
 
 ### Bootstrap
-Before you you can start the API, you need to bootstrap the Service API and inject a sysadmin user: 
-```sh
-./bin/npolar-api-bootstrap`
-```
+Before you you can start the API, you need to bootstrap the Service API and set a sysadmin user.
+
+Authorization. Unless you have a development LDAP instance, select CouchDB as authorization backend.
+
 Seed file for the Service API: https://github.com/npolar/api.npolar.no/blob/master/seed/service/service-api.json
+
+```sh
+./bin/npolar-api-bootstrap
+```
 
 **Start**
 ```
