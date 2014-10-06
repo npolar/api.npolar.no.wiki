@@ -1,44 +1,40 @@
 After finishing the installation outlined below, you can setup a [new API](New API).
 
-Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/server) 14.04 LTS.
-## Server software
-Before you begin, you need to setup CouchDB and Elasticsearch.
+Before you begin, you need to [[Install CouchDB and Elasticsearch]].
 
+Instructions here are tested on [Ubuntu Server](http://www.ubuntu.com/download/server) 14.04 LTS.
 
 ## Development
-
-### curl
-```sh
-sudo apt-get install curl
-```
-
 ### Ruby (via RVM)
-
 ``` sh
+sudo apt-get install curl git
 curl -L https://get.rvm.io | bash -s stable --autolibs=enabled --ruby=2.1
 source ~/.bashrc # Load RVM path info into the terminal
 ```
 
-### Sources
+### git clone
 ```sh
-sudo apt-get install git libxml2-dev libxslt-dev 
-git clone https://github.com/npolar/api.npolar.no.git
+sudo apt-get install libxml2-dev libxslt-dev
 # git clone git@github.com:npolar/api.npolar.no.git # Read+Write git clone, requires .ssh key
+git clone https://github.com/npolar/api.npolar.no.git
 cd api.npolar.no
-cp config/ldap.json_dist config/ldap.json # && nano ldap.json
 bundle install
-rspec
 ```
-### ENV
-``` sh
-echo 'export NPOLAR_API_COUCHDB=https://username:password@couchdb.example.com:6984' >> ~/.bashrc
-echo 'export NPOLAR_API_ELASTICSEARCH=elasticsearch.example.com' >> ~/.bashrc
+### Configuration
+Configuration is done via environmental variables, run
+``./bin/npolar-api-configure`` setup these. The tool will create a `config/env` file and add a `source` of this file to `~/.bashrc`
 
+### Bootstrap
+Before you you can start the API, you need to bootstrap the Service API and inject a sysadmin user: 
+```sh
+./bin/npolar-api-bootstrap`
 ```
-**Start API**
+Seed file for the Service API: https://github.com/npolar/api.npolar.no/blob/master/seed/service/service-api.json
+
+**Start**
 ```
 cd ~/api.npolar.no
-shotgun # http://localhost:9393
+bundle exec shotgun # http://localhost:9393
 ```
 ## Production
 Overview
