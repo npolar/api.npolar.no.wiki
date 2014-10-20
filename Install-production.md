@@ -16,8 +16,14 @@
 ```sh
 sudo useradd -m -G users,sudo -s /bin/bash api
 sudo su - api && cd ~
+
+# ruby / rvm @todo
+# install rvm: curl -sSL https://get.rvm.io | bash -s stable
+# update rvm:rvm get head
+rvm install 2.1
 git clone git://github.com/npolar/api.npolar.no.git
 bundle install --binstubs
+
 
 # The alias points to the Ruby you want to use. On Ruby update alias needs to be updated as well
 rvm alias create api ruby-2.3.1 
