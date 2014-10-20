@@ -50,3 +50,5 @@ Restart the API on Unicorn without affecting other services you run on nginx
 ``` sh
 # service api.npolar.no restart
 ```
+
+See alse: [[Install]]
