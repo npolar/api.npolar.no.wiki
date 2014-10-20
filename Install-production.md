@@ -21,7 +21,9 @@ sudo su - api && cd ~
 # install rvm: curl -sSL https://get.rvm.io | bash -s stable
 # update rvm:rvm get head
 rvm install 2.1
+rvm use 2.1 --default
 git clone git://github.com/npolar/api.npolar.no.git
+# update git pull of course
 bundle install --binstubs
 
 
