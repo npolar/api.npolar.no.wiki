@@ -29,7 +29,8 @@ bundle install --binstubs
 
 # The alias points to the Ruby you want to use. On Ruby update alias needs to be updated as well
 rvm alias create api ruby-2.3.1 
-rvm api wrapper unicorn # Generates a unicorn wrapper with env at /home/api/.rvm/wrappers/api/unicorn
+rvm wrapper default unicorn
+ # Generates a unicorn wrapper with env at /home/api/.rvm/wrappers/api/unicorn
 
 sudo cp ~/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
 ```
