@@ -3,11 +3,13 @@
 * Use a read-only `git clone git://github.com/npolar/api.npolar.no.git`
 * Use a dedicated `api` user
 * Use `bundle install --binstubs`
+* Create a wrapper for unicorn that points to the user based Ruby install
 * Create a **init.d** script and make sure that the API starts on reboot
 * Remove `sudo` from api user after install
 
 ### Links
 * [nginx installation](http://wiki.nginx.org/Install)
+* [unicorn wrapper with env](http://rvm.io/integration/init-d)
 * [configuration examples](https://github.com/npolar/api.npolar.no/blob/master/example/install).
 
 ### Quickstart
@@ -16,6 +18,11 @@ sudo useradd -m -G users,sudo -s /bin/bash api
 sudo su - api && cd ~
 git clone git://github.com/npolar/api.npolar.no.git
 bundle install --binstubs
+
+# The alias points to the Ruby you want to use. On Ruby update alias needs to be updated as well
+rvm alias create api ruby-2.3.1 
+rvm api wrapper unicorn # Generates a unicorn wrapper with env at /home/api/.rvm/wrappers/api/unicorn
+
 sudo cp ~/api.npolar.no/example/install/etc/init.d/api.npolar.no /etc/init.d/
 ```
 
