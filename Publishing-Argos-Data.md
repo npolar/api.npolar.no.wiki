@@ -1,4 +1,5 @@
 Publishing tracking data consists of 3 steps:
+
 1. Analyse and publish source metadata and raw source documents to /source
 2. Update the **deployment** metadata (linking species and individuals to tracking platform id)
 3. Publish the actual tracking data
