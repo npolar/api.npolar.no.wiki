@@ -1,4 +1,4 @@
 # api.npolar.no [wiki](_pages)
 
-* [[Placenames API]]
+* [[Placename API]]
 * [[Tracking API]]
