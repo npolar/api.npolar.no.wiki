@@ -1,4 +1,4 @@
 # api.npolar.no [wiki](_pages)
 
-API documentation
+* [[Placenames API]]
 * [[Tracking API]]
