@@ -8,5 +8,5 @@ http://api.npolar.no/placename/?q=&filter-location=Svalbard&filter-approved=true
 [**Alias latitude/longitude for north/east**](
 http://api.npolar.no/placename/?q=&fields=latitude:north,longitude:east,title,ident&format=csv&limit=99999)
 
-[[**Map**]]
-(http://api.npolar.no/placename/?q=&format=&fields=latitude:north,longitude:east,title,terrain,updated,approved,country,newer_approved,ident_replaced_by,location,terrain_id&map&filter-approved=true&filter-location=Dronning+Maud+Land)
+[**GeJSON of all glaciers**]
+(http://api.npolar.no/placename/?q=&format=geojson&fields=latitude:north,longitude:east,title,terrain,updated,approved,country,newer_approved,ident_replaced_by,location,terrain_id&filter-approved=true&filter-terrain=Isbre)
