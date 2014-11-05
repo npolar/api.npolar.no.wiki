@@ -1,1 +1,1 @@
-* [Queries]([Placename-API-Queries])
+* [Queries](Placename-API-Queries)
