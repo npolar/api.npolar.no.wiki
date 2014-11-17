@@ -1,4 +1,4 @@
-There's an API for that! Use the [Service](http://api.npolar.no/service) API is used to create new APIs.
+There's an API for that! Use the [Service](http://api.npolar.no/service) API to create new APIs.
 
 ## Quickstart
 For JSON APIs, powered by CoucDB and Elasticsearch, creating a new endpoint is simply done by a PUT of a service document:
