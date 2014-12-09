@@ -1,5 +1,4 @@
-[**Svalbard names GeoJSON**](
-http://api.npolar.no/placename/?q=&format=geojson&fields=latitude:north,longitude:east,title,terrain,updated,approved,country,location,ident&filter-approved=true&filter-location=Svalbard&limit=100)
+[**Svalbard names GeoJSON**](http://api.npolar.no/placename/?q=&format=geojson&fields=latitude:north,longitude:east,title,terrain,updated,approved,country,location,ident&filter-approved=true&filter-location=Svalbard&limit=100)
 
 [**Approved Svalbard names as CSV**](
 http://api.npolar.no/placename/?q=&filter-location=Svalbard&filter-approved=true&fields=ident,title,north,east,origin,definition&format=csv&limit=100)
