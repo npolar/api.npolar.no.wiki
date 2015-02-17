@@ -1,7 +1,7 @@
 There are 3 indicator APIs:
-* /indicator (metadata)
-* /indicator/parameter (metadata)
-* /indicator/timeseries (data)
+* [/indicator](http://api.npolar.no/indicator/?q=) (metadata)
+* [/indicator/parameter](http://api.npolar.no/indicator/parameter/?q=) (metadata)
+* [/indicator/timeseries](http://api.npolar.no/indicator/timeseries/?q=) (data)
 
 ### Relations
 
