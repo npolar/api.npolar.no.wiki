@@ -4,7 +4,7 @@ Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-
 Temperature data is in the 3rd byte, when the first byte is "02".
 Decimal values of 127 or less are positive (+) temperatures in Celsius, but values >= 128 are negative numbers and needs special attention/conversion, see below.
 
-Example query [Platform 83287 CSV: measured,type,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos)
+Example query [Temperature data of Argos platform 83287](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos) (CSV) - [http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos](JSON)
 ```
 measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T22:07:11Z	ds	83287	35.771	-78.849	10	02|174|20|184
