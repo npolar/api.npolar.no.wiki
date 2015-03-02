@@ -8,7 +8,7 @@ Example query [Temperature data of Argos platform 83287](http://api.npolar.no/tr
 ```
 measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T22:07:11Z	ds	83287	35.771	-78.849	10	02|174|20|184
-2009-04-06T17:32:24Z	ds	83287			10	02|179|54|13Documentation5
+2009-04-06T17:32:24Z	ds	83287			10	02|179|54|135
 2009-04-06T17:28:24Z	ds	83287			10	02|179|54|135
 2009-04-06T17:04:23Z	ds	83287			10	02|178|48|128
 2009-04-06T17:04:23Z	diag	83287			10	02|178|48|128
