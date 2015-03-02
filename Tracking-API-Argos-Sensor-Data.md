@@ -28,7 +28,7 @@ first complement the number and then add a one to the result, remembering to app
 * [Platform 83287](http://api.npolar.no/tracking/?filter-type=ds&q=&fields=measured,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc)
 ```
 measured	platform	latitude	longitude	individual	sensor_data
-2009-09-06T12:51:07Z	83287			10	02|166|24|188
-2009-09-06T12:47:07Z	83287			10	02|166|24|188
-2009-09-06T12:39:07Z	83287	78.273	15.872	10	02|166|24|188
+2009-04-06T16:40:21Z	83287	35.758	-78.816	10	02|178|48|128
+2009-04-06T15:20:18Z	83287			10	02|175|21|184
+2008-05-03T15:15:32Z	83287	78.237	15.511		02|168|01|171
 ```
