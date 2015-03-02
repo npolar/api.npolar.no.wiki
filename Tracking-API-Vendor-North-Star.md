@@ -1,6 +1,6 @@
-# [North Star](https://www.northstarst.com)
+Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format.
 
-**Temperature**
+### Temperature
 Temperature data is in the 3rd byte, when the first byte is "02".
 Decimal values of 127 or less are positive (+) temperatures in Celsius, but values >= 128 are negative numbers and needs special attention/conversion, see below.
 
@@ -8,7 +8,7 @@ Example query [Platform 83287 CSV: measured,type,platform,latitude,longitude,ind
 ```
 measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T22:07:11Z	ds	83287	35.771	-78.849	10	02|174|20|184
-2009-04-06T17:32:24Z	ds	83287			10	02|179|54|135
+2009-04-06T17:32:24Z	ds	83287			10	02|179|54|13Documentation5
 2009-04-06T17:28:24Z	ds	83287			10	02|179|54|135
 2009-04-06T17:04:23Z	ds	83287			10	02|178|48|128
 2009-04-06T17:04:23Z	diag	83287			10	02|178|48|128
@@ -19,8 +19,7 @@ measured	platform	latitude	longitude	individual	sensor_data
 2008-05-03T15:15:32Z	ds	83287	78.237	15.511		02|168|01|171
 ```
 
-## Documentation
-4-byte sensor data, documented in "MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS"
+## MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS
 >(5) Temperature - The temperature is in degrees centegrade. Negative temperatures are given in two's complement representation.  The temperature is a single byte signed (two's complement) integer.
 
 >	(5) Temperature (Centigrade)
