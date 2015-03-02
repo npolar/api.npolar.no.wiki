@@ -20,7 +20,10 @@ measured	platform	latitude	longitude	individual	sensor_data
 ```
 The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
 
-## MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS
+## Documentation
+
+**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**
+
 >(5) Temperature - The temperature is in degrees centegrade. Negative temperatures are given in two's complement representation.  The temperature is a single byte signed (two's complement) integer.
 
 >	(5) Temperature (Centigrade)
