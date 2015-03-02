@@ -25,7 +25,7 @@ first complement the number and then add a one to the result, remembering to app
 >	Temperature = 14H = 0001 0100 (binary) = 20 (decimal) 
 >	Temperature = (+) 20  centigrade.
 
-* [Platform 83287](http://api.npolar.no/tracking/?filter-type=ds&q=&fields=measured,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc)
+* [Platform 83287 CSV: measured,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?filter-type=ds&q=&fields=measured,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc)
 ```
 measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T16:40:21Z	83287	35.758	-78.816	10	02|178|48|128
