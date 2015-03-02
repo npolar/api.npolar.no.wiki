@@ -1,15 +1,21 @@
 # [North Star](https://www.northstarst.com)
 
-
-
 **Temperature**
-Temperature in Celsius is the 3rd byte, when the first byte is "02"
-* [Platform 83287 CSV: measured,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?filter-type=ds&q=&fields=measured,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc)
+Temperature data is in the 3rd byte, when the first byte is "02"
+
+Example query [Platform 83287 CSV: measured,type,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos)
 ```
 measured	platform	latitude	longitude	individual	sensor_data
-2009-04-06T16:40:21Z	83287	35.758	-78.816	10	02|178|48|128
-2009-04-06T15:20:18Z	83287			10	02|175|21|184
-2008-05-03T15:15:32Z	83287	78.237	15.511		02|168|01|171
+2009-04-06T22:07:11Z	ds	83287	35.771	-78.849	10	02|174|20|184
+2009-04-06T17:32:24Z	ds	83287			10	02|179|54|135
+2009-04-06T17:28:24Z	ds	83287			10	02|179|54|135
+2009-04-06T17:04:23Z	ds	83287			10	02|178|48|128
+2009-04-06T17:04:23Z	diag	83287			10	02|178|48|128
+2009-04-06T16:40:21Z	ds	83287	35.758	-78.816	10	02|178|48|128
+2009-04-06T16:39:51Z	diag	83287	35.758	-78.816	10	02|178|48|128
+2009-04-06T15:20:18Z	ds	83287			10	02|175|21|184
+2009-04-06T15:20:17Z	diag	83287	36.999	-85.3	10	02|175|21|184
+2008-05-03T15:15:32Z	ds	83287	78.237	15.511		02|168|01|171
 ```
 
 ## Documentation
