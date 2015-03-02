@@ -1,7 +1,8 @@
 # [North Star](https://www.northstarst.com)
 
 **Temperature**
-Temperature data is in the 3rd byte, when the first byte is "02"
+Temperature data is in the 3rd byte, when the first byte is "02".
+Decimal values of 127 or less are positive (+) temperatures in Celsius, but values >= 128 are negative numbers and needs special attention/conversion, see below.
 
 Example query [Platform 83287 CSV: measured,type,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos)
 ```
