@@ -6,4 +6,4 @@ The [Tracking](http://api.npolar.no/tracking/?q=) API contains position and sens
 * [[Tracking API JSON]] (data format)
 * [[Tracking API FAQ]]
 * [[Tracking Deployment API]]
-* [[Tracking Sensor Data]]
+* [[Tracking API Sensor Data]]
