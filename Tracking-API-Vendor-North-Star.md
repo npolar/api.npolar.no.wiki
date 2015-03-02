@@ -1,11 +1,19 @@
 # [North Star](https://www.northstarst.com)
 
-#### 4-byte sensor data
-Documentation: "MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS"
+
 
 **Temperature**
 Temperature in Celsius is the 3rd byte, when the first byte is "02"
+* [Platform 83287 CSV: measured,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?filter-type=ds&q=&fields=measured,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc)
+```
+measured	platform	latitude	longitude	individual	sensor_data
+2009-04-06T16:40:21Z	83287	35.758	-78.816	10	02|178|48|128
+2009-04-06T15:20:18Z	83287			10	02|175|21|184
+2008-05-03T15:15:32Z	83287	78.237	15.511		02|168|01|171
+```
 
+## Documentation
+4-byte sensor data, documented in "MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS"
 >(5) Temperature - The temperature is in degrees centegrade. Negative temperatures are given in two's complement representation.  The temperature is a single byte signed (two's complement) integer.
 
 >	(5) Temperature (Centigrade)
@@ -24,11 +32,3 @@ first complement the number and then add a one to the result, remembering to app
 >
 >	Temperature = 14H = 0001 0100 (binary) = 20 (decimal) 
 >	Temperature = (+) 20  centigrade.
-
-* [Platform 83287 CSV: measured,platform,latitude,longitude,individual,sensor_data](http://api.npolar.no/tracking/?filter-type=ds&q=&fields=measured,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc)
-```
-measured	platform	latitude	longitude	individual	sensor_data
-2009-04-06T16:40:21Z	83287	35.758	-78.816	10	02|178|48|128
-2009-04-06T15:20:18Z	83287			10	02|175|21|184
-2008-05-03T15:15:32Z	83287	78.237	15.511		02|168|01|171
-```
