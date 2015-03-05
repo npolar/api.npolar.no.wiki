@@ -25,8 +25,5 @@ measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T16:39:51Z	diag	83287	35.758	-78.816	10	02|178|48|128
 2009-04-06T15:20:18Z	ds	83287			10	02|175|21|184
 2009-04-06T15:20:17Z	diag	83287	36.999	-85.3	10	02|175|21|184
-2008-05-03T15:15:32Z	ds	83287	78.237	15.511		02|168|01|171
 ```
-Notice how the temperature rises after the tag is deployed, read from the bottom. (The first row has no "individual", this is before the tag is deployed, temperature is 1 C).
-
 The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
