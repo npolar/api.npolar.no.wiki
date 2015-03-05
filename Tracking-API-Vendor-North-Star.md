@@ -1,6 +1,6 @@
 Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format, see [**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**] for detailed documentation.
 
-The [npolar/argos-ruby] project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb)
+The [[npolar/argos-ruby]] project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb)
 
 ### Temperature
 Temperature data is in the 3rd byte, when the first byte is "02".
