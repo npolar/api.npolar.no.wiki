@@ -27,7 +27,7 @@ The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,
 
 ## Documentation
 
-**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**
+[**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**](https://raw.githubusercontent.com/npolar/argos-ruby/master/documents/northstarst.com/message-formats-4-byte-sensor-data.txt)
 
 >(5) Temperature - The temperature is in degrees centegrade. Negative temperatures are given in two's complement representation.  The temperature is a single byte signed (two's complement) integer.
 
