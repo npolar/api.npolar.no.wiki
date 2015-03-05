@@ -1,4 +1,4 @@
-Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format, see [**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**] for detailed documentation.
+Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format, see [**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**](https://raw.githubusercontent.com/npolar/argos-ruby/master/documents/northstarst.com/message-formats-4-byte-sensor-data.txt) for detailed documentation.
 
 The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb).
 
