@@ -1,15 +1,17 @@
 Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format, see [**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**] for detailed documentation.
 
-The [[npolar/argos-ruby]] project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb)
+The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb).
 
 ### Temperature
 Temperature data is in the 3rd byte, when the first byte is "02".
 
-Decimal values of 127 or less are positive (+) temperatures in Celsius, but values >= 128 are negative numbers and needs special attention/conversion, see below.
-
 Blake Henke, North Star:
 >On a living bird, the bird’s body heat tends to keep the PTT temperature about 10-15 degrees C above ambient.
 
+* Numbers <= 127 are positive temperatures (in Celsius)
+* Numbers >= 128 are negative numbers, they need a conversion
+
+Negative numbers conversion: complement (flip) the 8-bit byte string, add 1, and set to negative
 
 Example query [Temperature data of Argos platform 83287](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=csv&filter-platform=83287&sort=measured+desc&filter-technology=argos) (CSV)
 ```
@@ -25,6 +27,6 @@ measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T15:20:17Z	diag	83287	36.999	-85.3	10	02|175|21|184
 2008-05-03T15:15:32Z	ds	83287	78.237	15.511		02|168|01|171
 ```
-The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
+Notice how the temperature rises after the tag is deployed, read from the bottom. (The first row has no "individual", this is before the tag is deployed, temperature is 1 C).
 
-## Documentation
+The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
