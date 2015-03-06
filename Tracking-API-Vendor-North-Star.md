@@ -1,6 +1,28 @@
 Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format, see [**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**](https://raw.githubusercontent.com/npolar/argos-ruby/master/documents/northstarst.com/message-formats-4-byte-sensor-data.txt) for detailed documentation.
 
-The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb).
+The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb) for all 4 message types:
+
+```
+Argos::NorthStar4BytesDecoder
+  #sensor_data= forces data to array of 10-base integers
+  #data
+    message type 0
+      #data is a Hash with current_season and activity_count
+    message type 1
+      #data is a Hash with transmissions (count)
+    message type 2
+      #data is Hash with voltage and temperature
+    message type 3
+      #data is Hash with system_weeks, system_hours, and run_time (seconds)
+  #temperature (Celsius)
+    [+]
+      positive temperature is equal to sensor byte 3 (of 4)
+    [-]
+      negative temperature is the complement of the binary number plus 1
+  #voltage (V)
+    should eq 3.66
+
+```
 
 ### Temperature
 Temperature data is in the 3rd byte, when the first byte is "02".
