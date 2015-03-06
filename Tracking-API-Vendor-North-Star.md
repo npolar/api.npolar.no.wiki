@@ -3,25 +3,29 @@ Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-
 The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb) for all 4 message types.
 
 ```json
+argos-ruby git:(master) ✗ rspec spec/argos/northstar_4bytes_decoder_spec.rb
+
 Argos::NorthStar4BytesDecoder
   #sensor_data= forces data to array of 10-base integers
   #data
-    message type 0
-      #data is a Hash with current_season and activity_count
-    message type 1
-      #data is a Hash with transmissions (count)
-    message type 2 [02,174,20,184]
-      #data is Hash with voltage and temperature: { "message_type": 2, "voltage": 3.48, "temperature": 20 }
-    message type 3
-      #data is Hash with system_weeks, system_hours, and run_time (seconds)
+    message type 0: [0,1,248,249]
+      #data is a Hash with current_season and activity_count: {"message_type":0,"current_season":1,"activity_count":248}
+    message type 1: [1,3,245,255]
+      #data is a Hash with transmissions (count): {"message_type":1,"transmissions":1013}
+    message type 2: [2,174,20,184]
+      #data is Hash with voltage and temperature: {"message_type":2,"voltage":3.48,"temperature":20}
+    message type 3: [3,2,162,163]
+      #data is Hash with system_weeks, system_hours, and run_time (seconds): {"message_type":3,"system_weeks":2,"system_hours":162,"run_time":1797980.16}
   #temperature (Celsius)
     [+]
       positive temperature is equal to sensor byte 3 (of 4)
     [-]
       negative temperature is the complement of the binary number plus 1
   #voltage (V)
-    should eq 3.66
+    183 = 3.66V
 
+Finished in 0.00226 seconds (files took 0.23126 seconds to load)
+8 examples, 0 failures
 ```
 
 ### Temperature
