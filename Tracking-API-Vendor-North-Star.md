@@ -1,8 +1,8 @@
 Bird-borne [North Star](https://www.northstarst.com) Argos transmitters use a 4-byte sensor data format, see [**MESSAGE FORMATS FOR THE FOUR-BYTE SENSOR DATA BROADCAST BY North Star PTT TRANSMITTERS**](https://raw.githubusercontent.com/npolar/argos-ruby/master/documents/northstarst.com/message-formats-4-byte-sensor-data.txt) for detailed documentation.
 
-The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb) for all 4 message types:
+The [argos-ruby](https://github.com/npolar/argos-ruby) project contains a [decoder](https://github.com/npolar/argos-ruby/blob/master/lib/argos/northstar_4bytes.rb) for all 4 message types.
 
-```
+```json
 Argos::NorthStar4BytesDecoder
   #sensor_data= forces data to array of 10-base integers
   #data
@@ -10,8 +10,8 @@ Argos::NorthStar4BytesDecoder
       #data is a Hash with current_season and activity_count
     message type 1
       #data is a Hash with transmissions (count)
-    message type 2
-      #data is Hash with voltage and temperature
+    message type 2 [02,174,20,184]
+      #data is Hash with voltage and temperature: { "message_type": 2, "voltage": 3.48, "temperature": 20 }
     message type 3
       #data is Hash with system_weeks, system_hours, and run_time (seconds)
   #temperature (Celsius)
@@ -49,3 +49,7 @@ measured	platform	latitude	longitude	individual	sensor_data
 2009-04-06T15:20:17Z	diag	83287	36.999	-85.3	10	02|175|21|184
 ```
 The same data as [JSON Array](http://api.npolar.no/tracking/?q=&fields=measured,type,platform,latitude,longitude,individual,sensor_data&filter-sensor_data=02&limit=1000&format=json&variant=array&filter-platform=83287&sort=measured+desc&filter-technology=argos)
+
+
+
+
