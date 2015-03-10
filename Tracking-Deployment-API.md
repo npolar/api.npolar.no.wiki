@@ -9,5 +9,4 @@ The [Tracking Deployment API](http://api.npolar.no/tracking/deployment/?q=) cont
 
 ### Useful queries
 **Current (not-terminated) platforms**
-* [Arctic fox](http://api.npolar.no/tracking/deployment/?limit=1000&q=&fields=technology,platform,deployed&filter-
-object=Arctic+fox&format=csv&sort=platform&not-terminated=0..)
+* [Arctic fox](http://api.npolar.no/tracking/deployment/?limit=1000&q=&fields=technology,platform,deployed&filter-object=Arctic+fox&format=csv&sort=platform&not-terminated=0..)
