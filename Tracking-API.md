@@ -12,4 +12,4 @@ Data is stored as JSON with one document for each message sent from a transmitte
 
 ### Tracking programs
 * [Polar bear](Tracking Polar Bear)
-* [Arctic fox](Tracking Arctic fox)  - [Tracking Arctic fox API]
+* [Arctic fox](Tracking Arctic fox)  - [[Tracking Arctic fox API]]
