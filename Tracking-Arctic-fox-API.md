@@ -13,14 +13,19 @@ For internal data management documentation: [README](https://github.com/npolar/a
 * Use **format=** and **variant=** parameters to control the response format ("json", "csv") or variant.
 * Use **limit=** to set the maximum number of documents to retrieve.
 
-### Individual 1
+### Examples
 
-* [JSON array](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=array&fields=program,platform,individual,object,measured,temperature,voltage,latitude,longitude,lc,message_type,type,technology&limit=9999)
-* [JSON feed](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=atom&fields=program,platform,individual,object,measured,temperature,voltage,latitude,longitude,lc,message_type,type,technology&limit=9999)
-* [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=csv&variant=atom&fields=program,platform,individual,object,measured,temperature,voltage,latitude,longitude,lc,message_type,type,technology&limit=9999)
+#### Position data
+**Individual 1** (position data)
 
-### Platform 113909
-* [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&format=csv&fields=program,platform,individual,object,measured,temperature,voltage,latitude,longitude,lc,message_type,type,technology&filter-platform=113909&limit=9999)
+* [JSON array](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=array&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
+* [JSON feed](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
+* [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=csv&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
+
+**Platform 113909** (position data)
+* [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&format=csv&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&filter-platform=113909&limit=9999)
+
+### Sensor data
 
 ## Deployments
 ### Deployments of platform 113909
