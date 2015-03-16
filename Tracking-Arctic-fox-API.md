@@ -1,6 +1,6 @@
 Arctic fox GPS tracking data is available at https://api.npolar.no/tracking/arctic-fox/?q= [restricted]
 
-For [metadata](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94) of the dataset, visit [data.npolar.no]([https://data.npolar.no).
+For [metadata](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94) of the dataset, visit [data.npolar.no](https://data.npolar.no).
 
 See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
 
