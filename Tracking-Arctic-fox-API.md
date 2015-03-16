@@ -4,6 +4,8 @@ For [metadata](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f
 
 See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
 
+For internal data management documentation: [README](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
+
 ## Data
 ### Individual 1
 
