@@ -1,0 +1,1 @@
+See [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
