@@ -49,7 +49,7 @@ individual	latitude	longitude	measured	voltage	transmissions	temperature
 
 ## More information
 
-Metadata for this dataset is published on [data.npolar.no](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94).
+Metadata for this dataset is published on [data.npolar.no](https://data.npolar.no/dataset/8337bbf0-85e9-49cb-b070-9fa5fe503c82).
 
 See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
 
