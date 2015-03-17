@@ -1,18 +1,5 @@
 Arctic fox GPS tracking data is available at https://api.npolar.no/tracking/arctic-fox/?q= [restricted]
 
-Metadata for this dataset is published on [data.npolar.no](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94).
-
-See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
-
-See also [Arctic fox GPS tracking data management](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
-
-## Data
-### Query parameters
-
-* Use **fields=** to set a comma-separated list of fields to retrieve, or just remove this parameter to get all fields.
-* Use **format=** and **variant=** parameters to control the response format ("json", "csv") or variant.
-* Use **limit=** to set the maximum number of documents to retrieve.
-
 ### Examples
 
 #### Position data
@@ -62,3 +49,18 @@ platform	measured	voltage	transmissions	temperature
 ### All Arctic fox trackers
 * [CSV](http://api.npolar.no/tracking/deployment/?q=&format=csv&fields=program,platform,individual,object,deployed,terminated,technology&filter-object=Arctic fox&limit=9999)
 * [JSON array](http://api.npolar.no/tracking/deployment/?q=&format=json&variant=array&fields=program,platform,individual,object,deployed,terminated,technology&filter-object=Arctic fox&limit=9999) 
+
+## More information
+
+Metadata for this dataset is published on [data.npolar.no](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94).
+
+See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
+
+See also [Arctic fox GPS tracking data management](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
+
+## Query parameters
+All example queries above may be tuned using a set of common query parameters
+* Use **fields=** to set a comma-separated list of fields to retrieve, or just remove this parameter to get all fields.
+* Use **format=** and **variant=** parameters to control the response format ("json", "csv") or variant.
+* Use **limit=** to set the maximum number of documents to retrieve.
+
