@@ -1,10 +1,10 @@
 Arctic fox GPS tracking data is available at https://api.npolar.no/tracking/arctic-fox/?q= [restricted]
 
-For [metadata](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94) of the dataset, visit [data.npolar.no](https://data.npolar.no).
+Metadata for this dataset is published on [data.npolar.no](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94).
 
 See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
 
-For internal data management documentation: [README](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
+See also [Arctic fox GPS tracking data management](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
 
 ## Data
 ### Query parameters
@@ -21,11 +21,37 @@ For internal data management documentation: [README](https://github.com/npolar/a
 **Platform 113909**: [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&format=csv&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&filter-platform=113909&limit=9999)
 
 ### Sensor data
+There are four different sensor messages
+
+**Type 0**
 
 ```json
-{:message_type=>0, :battery_voltage=>3.536, :transmissions=>3200, :temperature=>13.0, :schedule=>"A"}
+{ "message_type": 0, "battery_voltage": 3.536, "transmissions": 3200, "temperature": 13.0, "schedule": "A"}
+```
+[Message type 0](http://api.npolar.no/tracking/arctic-fox/?q=&filter-platform=113907&sort=-measured&format=csv&limit=100&fields=platform,measured,voltage,transmissions,temperature&filter-message_type=0)
+
+```
+platform	measured	voltage	transmissions	temperature
+113907	2015-03-16T16:53:31.000Z	3.216	256	-10.045
+113907	2015-03-16T16:36:31.000Z	3.216	128	-10.045
+113907	2015-03-16T16:31:31.000Z	3.216	128	-10.045
+```
+
+**Type 2**
+
+```json
 {:message_type=>2, :activity_today=>25, :activity_yesterday=>31, :activity_3_days_ago=>22}
+```
+
+**Type 6**
+
+```json
 {:message_type=>6, :battery_voltage=>3.444, :battery_current=>0.144, :reflection_coefficient=>34}
+```
+
+**Type 7**
+
+```json
 {:message_type=>7, :sensor_hour=>16, :sensor_minute=>46, :sensor_second=>58, :transmissions_total=>32768}
 ```
 
