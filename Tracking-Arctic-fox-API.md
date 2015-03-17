@@ -13,12 +13,12 @@ There are four different sensor messages
 ```json
 { "message_type": 0, "battery_voltage": 3.536, "transmissions": 3200, "temperature": 13.0, "schedule": "A"}
 ```
-[CSV (message type 0) for platform 113907](http://api.npolar.no/tracking/arctic-fox/?q=&filter-platform=113907&sort=-measured&format=csv&limit=100&fields=platform,individual,latitude,longitude,measured,voltage,transmissions,temperature&filter-message_type=0)
+[CSV (message type 0) for platform 113907](http://api.npolar.no/tracking/arctic-fox/?q=&filter-platform=113907&sort=-measured&format=csv&limit=100&fields=individual,latitude,longitude,measured,voltage,transmissions,temperature&filter-message_type=0)
 
 ```
-platform	individual	latitude	longitude	measured	voltage	transmissions	temperature
-113907	10	78.85341	13.85606	2015-03-16T16:53:31.000Z	3.216	256	-10.045
-113907	10	78.8486	13.84186	2015-03-16T16:36:31.000Z	3.216	128	-10.045
+individual	latitude	longitude	measured	voltage	transmissions	temperature
+10	78.85341	13.85606	2015-03-16T16:53:31.000Z	3.216	256	-10.045
+10	78.84860	13.84186	2015-03-16T16:36:31.000Z	3.216	128	-10.045
 ```
 
 **Type 2**
