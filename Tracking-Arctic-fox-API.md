@@ -1,7 +1,5 @@
 Arctic fox GPS tracking data is available at https://api.npolar.no/tracking/arctic-fox/?q= [restricted]
 
-### Examples
-
 #### Position data
 **Individual 1**: JSON [array](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=array&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999), JSON [feed](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999), [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=csv&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
 
@@ -15,7 +13,7 @@ There are four different sensor messages
 ```json
 { "message_type": 0, "battery_voltage": 3.536, "transmissions": 3200, "temperature": 13.0, "schedule": "A"}
 ```
-[Message type 0](http://api.npolar.no/tracking/arctic-fox/?q=&filter-platform=113907&sort=-measured&format=csv&limit=100&fields=platform,measured,voltage,transmissions,temperature&filter-message_type=0)
+[CSV (message type 0) for platform 113907](http://api.npolar.no/tracking/arctic-fox/?q=&filter-platform=113907&sort=-measured&format=csv&limit=100&fields=platform,individual,latitude,longitude,measured,voltage,transmissions,temperature&filter-message_type=0)
 
 ```
 platform	measured	voltage	transmissions	temperature
