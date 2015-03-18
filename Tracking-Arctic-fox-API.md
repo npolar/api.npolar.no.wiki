@@ -6,7 +6,7 @@ Arctic fox GPS tracking data is available at https://api.npolar.no/tracking/arct
 **Platform 113909**: [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&format=csv&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&filter-platform=113909&limit=9999)
 
 ### Sensor data
-There are four different sensor messages
+There are four main types of sensor messages
 
 **Type 0**
 
@@ -69,5 +69,6 @@ See also [Arctic fox GPS tracking data management](https://github.com/npolar/api
 All example queries above may be tuned using a set of common query parameters
 * Use **fields=** to set a comma-separated list of fields to retrieve, or just remove this parameter to get all fields.
 * Use **format=** and **variant=** parameters to control the response format ("json", "csv") or variant.
-* Use **limit=** to set the maximum number of documents to retrieve.
+* Use **limit=** to set the maximum number of documents to retrieve
+* Use **sort=** to sort on a field (and sort=-field) to sort descending (newest first)
 
