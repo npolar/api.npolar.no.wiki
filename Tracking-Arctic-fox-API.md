@@ -61,9 +61,9 @@ latitude	longitude	individual	platform	measured	message_type	activity_today	acti
 
 Metadata for this dataset is published on [data.npolar.no](https://data.npolar.no/dataset/8337bbf0-85e9-49cb-b070-9fa5fe503c82).
 
-See also [[Tracking API]], as the Arctic fox service is just a variant of the restricted Tracking API with the automatic query **object=Arctic fox**.
+See also [[Tracking API]] - the Arctic fox tracking API is just a variant of the Tracking API with the automatic query **object=Arctic fox**.
 
-See also [Arctic fox GPS tracking data management](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
+See also [Arctic fox tracking data management](https://github.com/npolar/api.npolar.no/blob/master/external/cls.fr/arctic-fox/README.md).
 
 ## Query parameters
 All example queries above may be tuned using a set of common query parameters
