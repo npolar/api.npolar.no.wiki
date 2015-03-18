@@ -24,19 +24,19 @@ individual	latitude	longitude	measured	voltage	transmissions	temperature
 **Type 2**
 
 ```json
-{:message_type=>2, :activity_today=>25, :activity_yesterday=>31, :activity_3_days_ago=>22}
+{ "message_type": 2, "activity_today": 25, "activity_yesterday": 31, "activity_3_days_ago": 22 }
 ```
 
 **Type 6**
 
 ```json
-{:message_type=>6, :battery_voltage=>3.444, :battery_current=>0.144, :reflection_coefficient=>34}
+{ "message_type": 6, "battery_voltage": 3.444, "battery_current": 0.144, "reflection_coefficient": 34 }
 ```
 
 **Type 7**
 
 ```json
-{:message_type=>7, :sensor_hour=>16, :sensor_minute=>46, :sensor_second=>58, :transmissions_total=>32768}
+{ "message_type": 7, "sensor_hour": 16, "sensor_minute": 46, "sensor_second": 58, "transmissions_total": 32768 }
 ```
 
 ## Deployments
