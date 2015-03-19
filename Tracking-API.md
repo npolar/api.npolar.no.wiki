@@ -3,7 +3,7 @@ The [Restricted Tracking API](http://api.npolar.no/tracking/restricted/?q=) API 
 Data is stored as JSON with one document for each message sent from a transmitter platform. 
 
 ### More information
-* [Dataset](https://data.npolar.no/dataset/7e19e1eb-83ac-46b4-8b3a-befb860efe38) (on http://data.npolar.no)
+* [Dataset](https://data.npolar.no/dataset/7e19e1eb-83ac-46b4-8b3a-befb860efe38) on http://data.npolar.no
 * [[Tracking Data Preparation]]
 * [[Tracking API JSON]] (data format)
 * [[Tracking API FAQ]]
