@@ -1,5 +1,5 @@
 # api.npolar.no [wiki](_pages)
 
-* [[Indicator API]]s
-* [[Placename API]]
-* [[Tracking API]]
+* Open [[Indicator API]]s
+* Open [[Placename API]]
+* Restricted [[Tracking API]]
