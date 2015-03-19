@@ -1,5 +1,10 @@
 # api.npolar.no [wiki](_pages)
 
-* Open [[Indicator API]]s
-* Open [[Placename API]]
-* Restricted [[Tracking API]]
+## Open REST services
+* [[Indicator API]]s
+* [[Placename API]]
+
+## Restricted REST services
+* [[Tracking API]]s
+
+## Auth
