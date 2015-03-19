@@ -12,5 +12,5 @@ Data is stored as JSON with one document for each message sent from a transmitte
 
 ### Tracking datasets and child APIs
 * [Polar bear](Tracking Polar Bear)
-* [Arctic fox](https://data.npolar.no/dataset/8337bbf0-85e9-49cb-b070-9fa5fe503c82)  - [[Tracking Arctic fox API]]
-[Svalbard reindeer](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94)  - [[Tracking Svalbard Reindeer API]]
+* [Arctic fox](https://data.npolar.no/dataset/8337bbf0-85e9-49cb-b070-9fa5fe503c82) - [[Tracking Arctic fox API]]
+* [Svalbard reindeer](https://data.npolar.no/dataset/e62ec1a4-9aac-4a2f-9973-76d772c87f94) - [[Tracking Svalbard Reindeer API]]
