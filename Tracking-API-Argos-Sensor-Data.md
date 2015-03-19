@@ -1,1 +1,0 @@
-* [North Star](Tracking API Vendor North Star)
