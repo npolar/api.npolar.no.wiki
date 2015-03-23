@@ -14,7 +14,7 @@ Positions are kept in the fields latitude,longitude (and latitude2, longitude2) 
 * [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&format=csv&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&filter-platform=113909&limit=9999)
 
 ## Sensor data
-There are four main types of sensor messages
+There are four main types of sensor messages types (0,2,6,7).
 
 **Type 0**
 
