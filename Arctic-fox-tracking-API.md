@@ -4,9 +4,10 @@ Arctic fox tracking data is available at https://api.npolar.no/tracking/arctic-f
 Positions are kept in the fields latitude,longitude (and latitude2, longitude2) and may be exported in JSON (Tracking JSON, GeoJSON), and CSV.
 
 **Individual 1**: 
-* JSON [array](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=array&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
-* JSON [feed](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
-* [GeoJSON](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=geojson&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999&geometry=linestring)
+* Tracking JSON [array](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=array&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
+* Tracking JSON [feed](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=json&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
+* GeoJSON [LineString](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=geojson&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999&geometry=linestring)
+* GeoJSON [Point](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=geojson&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999&geometry=point)s
 * [CSV](http://api.npolar.no/tracking/arctic-fox/?q=&filter-individual=1&format=csv&variant=atom&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
 
 **Platform 113909**: 
