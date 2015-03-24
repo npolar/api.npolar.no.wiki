@@ -7,7 +7,7 @@ GPS positions are kept in the fields latitude,longitude and may be exported as J
 
 ### All Svalbard reindeer trackers
 * [CSV](http://api.npolar.no/tracking/deployment/?q=&format=csv&fields=provider,technology,platform,individual,platform_name,object,deployed,registered,features.properties.measured&filter-object=Svalbard+reindeer&limit=999&sort=-features.properties.measured)
-* [JSON array](http://api.npolar.no/tracking/deployment/?q=&format=json&variant=array&fields=provider,technology,platform,individual,platform_name,object,deployed,registered,features.properties.measured&filter-object=Svalbard+reindeer&limit=999&sort=-features.properties.measured) 
+* [JSON array](http://api.npolar.no/tracking/deployment/?q=&format=json&variant=array&fields=provider,technology,platform,individual,platform_name,object,deployed,registered,features&filter-object=Svalbard+reindeer&limit=999&sort=-features.properties.measured) 
 
 ## More information
 
