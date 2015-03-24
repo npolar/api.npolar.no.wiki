@@ -1,10 +1,8 @@
 # api.npolar.no [wiki](_pages)
 
-## [Open](http://api.npolar.no/service/?q=&filter-open=true) REST services
+See http://api.npolar.no/service/?q= for a complete list REST services
+
+## Service documentation
 * [[Indicator API]]s
-* [[Placename API]]
-
-## [Restricted](http://api.npolar.no/service/?q=&filter-open=false) REST services
+* [[Placename API]]s
 * [[Tracking API]]s
-
-## Auth
