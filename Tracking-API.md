@@ -1,4 +1,4 @@
-The [Restricted Tracking API](http://api.npolar.no/tracking/restricted/?q=) API contains biological satellite telemetry data, ie. position and sensor data collected by animal borne transmitter platforms.
+The restricted [Tracking API](http://api.npolar.no/tracking/restricted/?q=) API contains biological satellite telemetry data, ie. position and sensor data collected by animal borne transmitter platforms.
 
 Data is stored as JSON with one document for each message sent from a transmitter platform. 
 
