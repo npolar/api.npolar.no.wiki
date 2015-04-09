@@ -57,7 +57,7 @@ Restart the API on Unicorn without affecting other services you run on nginx
 #### Logrotate
 
 
-To setup log rotation you need to copy the file under example/install/logrotate to the /etc/logrotated.d folder. 
+To setup log rotation you need to copy the file under `api.npolar.no/example/install/logrotate` to the `/etc/logrotate.d` folder. 
 
 ```sh
 sudo cp ~/api.npolar.no/example/install/logrotate/api.npolar /etc/logrotate.d/
