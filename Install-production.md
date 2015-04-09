@@ -54,4 +54,15 @@ Restart the API on Unicorn without affecting other services you run on nginx
 # service api.npolar.no restart
 ```
 
+#### Logrotate
+
+
+To setup logrotate you need to copy the file under example/install/logrotate to the /etc/logrotated.d folder. 
+
+```sh
+sudo cp ~/api.npolar.no/example/install/logrotate/api.npolar /etc/logrotate.d/
+```
+
+(make sure to check if the log path in the logrotate file matches that of your install)
+
 See alse: [[Install]]
