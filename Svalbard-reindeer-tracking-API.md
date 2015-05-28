@@ -1,7 +1,14 @@
-Data service: http://api.npolar.no/tracking/svalbard-reindeer/?q= [**restricted**]
+Data service: http://api.npolar.no/tracking/svalbard-reindeer/?q= [**restricted access**]
 
 ## Data access
 GPS positions are kept in the fields latitude,longitude and may be exported as JSON (Tracking JSON, GeoJSON), and CSV.
+
+**Individual 1**: 
+* Tracking JSON [array](http://api.npolar.no/tracking/svalbard-reindeer/?q=&filter-individual=1&format=json&variant=array&fields=program,platform,individual,object,measured,latitude,longitude,lc,type,technology&limit=9999)
+* Tracking JSON [feed]
+* GeoJSON [LineString]
+* GeoJSON [Point]s
+* [CSV]()
 
 ## Deployments
 
