@@ -3,6 +3,7 @@ Data service: http://api.npolar.no/tracking/svalbard-reindeer/?q= [**restricted 
 ## Data access
 GPS positions are kept in the fields latitude,longitude and may be exported as JSON, GeoJSON, and CSV.
 
+Examples, note: **&limit=all** to get all data
 * [CSV](http://api.npolar.no/tracking/svalbard-reindeer/?q=&format=csv&fields=measured,platform,provider,latitude,longitude,altitude,activity_y,activity_x,hdop,temperature,time_to_fix,satellites,comment)
 * [JSON](http://api.npolar.no/tracking/svalbard-reindeer/?q=&format=json&variant=array&fields=measured,platform,provider,latitude,longitude,altitude,activity_y,activity_x,hdop,temperature,time_to_fix,satellites,comment)
 * [GeoJSON](http://api.npolar.no/tracking/svalbard-reindeer/?q=&format=geojson&fields=measured,platform,provider,latitude,longitude,altitude,activity_y,activity_x,hdop,temperature,time_to_fix,satellites,comment)
@@ -11,8 +12,8 @@ GPS positions are kept in the fields latitude,longitude and may be exported as J
 ### All Svalbard reindeer trackers
 Deployment metadata, including deployed time and individual:
 
-* [CSV](http://api.npolar.no/tracking/deployment/?q=&format=csv&fields=provider,technology,platform,individual,platform_name,object,deployed,registered,features.properties.measured&filter-object=Svalbard+reindeer&limit=999&sort=-features.properties.measured)
-* [JSON](http://api.npolar.no/tracking/deployment/?q=&format=json&variant=array&fields=provider,technology,platform,individual,platform_name,object,deployed,registered,features&filter-object=Svalbard+reindeer&limit=999&sort=-features.properties.measured)
+* [CSV](http://api.npolar.no/tracking/deployment/?q=&format=csv&fields=deployed,platform,platform_name,individual,deployed,comment&filter-object=Svalbard+reindeer&limit=all&sort=deployed)
+* [JSON](http://api.npolar.no/tracking/deployment/?q=&format=json&variant=array&fields=deployed,platform,platform_name,individual,deployed,comment&filter-object=Svalbard+reindeer&limit=999&sort=deployed)
 
 ## More information
 
