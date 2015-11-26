@@ -6,6 +6,8 @@
 * Create a wrapper for unicorn that points to the user based Ruby install
 * Create a **init.d** script and make sure that the API starts on reboot
 * Remove `sudo` from api user after install
+* Add nginx user to api/datacenter group
+* Make sure group has execution rights
 
 ### Links
 * [nginx installation](http://wiki.nginx.org/Install)
