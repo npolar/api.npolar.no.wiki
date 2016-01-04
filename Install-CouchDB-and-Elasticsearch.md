@@ -1,6 +1,5 @@
 ## CouchDB
 * Quick:``sudo apt-get install couchdb``
-* Recommended: [CouchDB](https://launchpad.net/~couchdb/+archive/ubuntu/stable) installation
 
 ## Elasticsearch
 * [Elasticsearch](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-repositories.html) installation
