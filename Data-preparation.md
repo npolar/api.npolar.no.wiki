@@ -27,6 +27,20 @@ Example of the above mould expressed in three formats
 latitude	longitude	measured	sea_water_salinity	sea_water_temperature	sea_water_pressure_due_to_sea_water	cruise	station
 77.5	3.0	2000-09-04T16:45:10Z	35.0057	3.0158	65.0	Framstrait-2000	59
 ```
+
+**JSON** (array)
+```JSON
+[{ "sea_water_temperature": 3.0158,
+  "station": "59",
+  "sea_water_pressure_due_to_sea_water": 65,
+  "measured": "2000-09-04T16:45:10Z",
+  "longitude": 3,
+  "latitude": 77.5,
+  "sea_water_salinity": 35.0057,
+  "cruise": "Framstrait-2000"
+}]
+```
+
 * [GeoJSON](http://api.npolar.no/oceanography/?q=&filter-collection=cast&filter-station=59&filter-cruise=Framstrait-2000&format=geojson&fields=sea_water_salinity,cruise,sea_water_temperature,sea_water_pressure_due_to_sea_water,latitude,longitude,station,collection,measured&limit=1)
 * [JSON](http://api.npolar.no/oceanography/?q=&filter-collection=cast&filter-station=59&filter-cruise=Framstrait-2000&format=json&fields=sea_water_salinity,cruise,sea_water_temperature,sea_water_pressure_due_to_sea_water,latitude,longitude,station,collection,measured&limit=1&variant=array) array
 
