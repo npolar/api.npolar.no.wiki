@@ -11,7 +11,7 @@ The [Npolar API](https://api.npolar.no) is searchable web data store open for an
 
 When data is published in a Npolar API, it is machine readable in multiple formats by any client with web access.
 
-The Npolar API is developed by [Norwegian Polar Data Centre](https:/data.npolar.no) (NPDC) staff on top of the powerful [Lucene]() search engine and [JSON]() database [CouchDB]().
+The Npolar API is developed by [Norwegian Polar Data Centre](https://data.npolar.no) (NPDC) staff on top of the powerful [Lucene]() search engine and [JSON]() database [CouchDB]().
 
 ## Data documents
 Before publishing data you need to break it down to a simple 2-dimensional (tabular) structure containing:
