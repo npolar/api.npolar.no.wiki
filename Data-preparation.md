@@ -1,6 +1,6 @@
 ## Preparing scientific data prior to publishing
 
-The following is a guide for scientists and others planning to deliver data to [Norwegian Polar Data Centre](https://data.npolar.no) (NPDC) staff for publishing on the web, in the Npolar API system.
+The following is a guide for scientists and others planning to deliver data to [Norwegian Polar Data Centre](https://data.npolar.no) (NPDC) staff for publishing on the web, in the [Npolar API](https://api.npolar.no)  system.
 
 ### Elevator-pitch version
 * Create UTF-8 text files
@@ -9,7 +9,7 @@ The following is a guide for scientists and others planning to deliver data to [
 * Bundle properties measured at the same space/time into documents (equivalent to one row of CSV)
 
 ### About the Npolar API
-The [Npolar API](https://api.npolar.no) is searchable web data store open for any kind of data originating from the Norwegian Polar Institute's activities.
+The Npolar API system consists of searchable web data stores open for any kind of data originating from the Norwegian Polar Institute's activities.
 
 When data is published in a Npolar API, it is machine readable in multiple formats by any client with web access.
 
