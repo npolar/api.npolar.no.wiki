@@ -1,6 +1,6 @@
 ## Preparing scientific data prior to publishing
 
-This page is guide for scientists and planning to deliver data to [Norwegian Polar Data Centre](https://data.npolar.no) (NPDC) staff for publishing on the web in the Npolar API system.
+The following is a guide for scientists and others planning to deliver data to [Norwegian Polar Data Centre](https://data.npolar.no) (NPDC) staff for publishing on the web, in the Npolar API system.
 
 ### Elevator-pitch version
 * Create UTF-8 text files
