@@ -44,17 +44,29 @@ latitude	longitude	measured	sea_water_salinity	sea_water_temperature	sea_water_p
 }]
 ```
 
-And lastly [GeoJSON](http://api.npolar.no/oceanography/?q=&filter-collection=cast&filter-station=59&filter-cruise=Framstrait-2000&format=geojson&fields=sea_water_salinity,cruise,sea_water_temperature,sea_water_pressure_due_to_sea_water,latitude,longitude,station,collection,measured&limit=1) (straight from the Oceanography API).
+And lastly: [GeoJSON](http://api.npolar.no/oceanography/?q=&filter-collection=cast&filter-station=59&filter-cruise=Framstrait-2000&format=geojson&fields=sea_water_salinity,cruise,sea_water_temperature,sea_water_pressure_due_to_sea_water,latitude,longitude,station,collection,measured&limit=1) (straight from the Oceanography API).
 
 All of the above documents are compatible with the variable defined in the [Oceanography API's JSON schema](https://github.com/npolar/api.npolar.no/blob/master/schema/oceanography_point-1.0.0.json).
 
+Use any of the above data formats for points, and GeoJSON for other geometries.
+
+### Retrieving data
 By breaking down the data into space-time points of measurements, the same data model applies no matter if the position is fixed or shifting, or it the measured time is fixed or varies (in contrast to e.g. [NOAA's approach](http://www.nodc.noaa.gov/data/formats/netcdf/v2.0/#keyprinciples).
 
-After publishing, retrieving data that belongs together is simple, here's the [CSV of the entire CTD profile of station 59 in the Framstrait-2000 cruise](http://api.npolar.no/oceanography/?q=&filter-station=59&filter-cruise=Framstrait-2000&format=csv&fields=latitude,longitude,measured,sea_water_salinity,sea_water_temperature,sea_water_pressure_due_to_sea_water,cruise,station&limit=all&sort=sea_water_pressure_due_to_sea_water)
+Retrieving data that belongs together is simple, here's the [CSV of the entire CTD profile of station 59 in the Framstrait-2000 cruise](http://api.npolar.no/oceanography/?q=&filter-station=59&filter-cruise=Framstrait-2000&format=csv&fields=latitude,longitude,measured,sea_water_salinity,sea_water_temperature,sea_water_pressure_due_to_sea_water,cruise,station&limit=all&sort=sea_water_pressure_due_to_sea_water)
 
-Notice the `filter-property=value` in the web address above, these makes it easy to link to any combination of data for any property.
+### Permanant URIs 
 
-Use any of the above data formats for points, and GeoJSON for other geometries.
+Notice the `filter-property=value` in the web address above, these makes it easy to link to any combination of data for any property. The permanent address of the entire Framstrait-2000 dataset is then, simply:
+
+http://api.npolar.no/oceanography/?q=&filter-cruise=Framstrait-2000
+
+### Download data
+
+**curl**
+```sh
+curl -H "Accept-Encoding: gzip" "http://api.npolar.no/oceanography/?q=&filter-cruise=Framstrait-2000&limit=all&format=csv" > fs2000-oceanography.csv
+```
 
 ### Normative references
 * Date/time: http://tools.ietf.org/html/rfc3339
