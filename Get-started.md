@@ -8,10 +8,9 @@ The Norwegian Polar Data Centre API is a service that lets users retrieve data f
 
 ###Where to find data
 
-We recommend looking for research data in our dataset database (link til https://data.npolar.no/datasets). Here you can find a short 
-description of the data [and description of each parameter and the metric used -TO DO!].
+We recommend looking for research data in our [dataset database](https://data.npolar.no/dataset). Here you can find a short description of the data.
 
-The database is also available through an API endpoint: api.npolar.no/dataset
+The database is also available through the [dataset API](https://api.npolar.no/dataset)
 
 
 
