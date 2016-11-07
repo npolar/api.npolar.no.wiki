@@ -24,7 +24,7 @@ where "/name" in the end of the link represents a data collection, f.ex. ["https
 
 
 To view the full dataset in HTML:
-"https://api.npolar.no/ name /?q=" f.ex. ["https://api.npolar.no/oceanography"](https://api.npolar.no/oceanography/?q=)
+"https://api.npolar.no/ name /?q=" f.ex. ["https://api.npolar.no/oceanography/?q="](https://api.npolar.no/oceanography/?q=)
 
 Use HTTP GET to get JSON data:
 "https://api.npolar.no/ name /?q=&format=json" f.ex. ["https://api.npolar.no/oceanography/?q=&format=json"](https://api.npolar.no/oceanography/?q=&format=json)
@@ -32,7 +32,7 @@ Use HTTP GET to get JSON data:
 Content-type is application/json.
 
 Use HTTP GET to get CSV data:
-https://api.npolar.no/<dataset>/?q=&format=csv f.ex. https://api.npolar.no/oceanography/?q=&format=csv
+https://api.npolar.no/ name /?q=&format=csv f.ex. [https://api.npolar.no/oceanography/?q=&format=csv](https://api.npolar.no/oceanography/?q=&format=csv)
 
 Content-type is text/csv
 
