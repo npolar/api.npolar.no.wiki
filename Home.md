@@ -2,7 +2,14 @@
 
 See http://api.npolar.no/service/?q= for a complete list of REST-style data services
 
+##Manuals
+* [[Get started]]
+
+
 ## Service documentation
 * [[Indicator API]]s
 * [[Placename API]]s
 * [[Tracking APIs]]
+
+
+
