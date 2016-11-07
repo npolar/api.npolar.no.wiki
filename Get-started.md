@@ -47,9 +47,9 @@ curl -XGET "https://api.npolar.no/vessel/?q=&format=json" -H "Content-Type=appli
 Use curl to get the expedition dataset and print it to standard output, usually screen display:
 curl -XGET "https://api.npolar.no/expedition/?q=&format=csv" -H "Content-Type=text/csv" 
 
-Use curl to access Svalbard marine mammals observations returning a json document to a file called sighting: 
-curl -XGET "https://api.npolar.no/sighting/?q=&format=json"  -H "Content-Type: application/json"  
--u <your-login-name> –k >> sighting
+Use curl to access to Inventory of past activities in Antarctica returning a json document to a file called inventory: 
+curl -XGET "https://api.npolar.no/inventory/?q=&format=json"  -H "Content-Type: application/json"  
+-u <your-login-name> –k >> inventory
 
 
 
