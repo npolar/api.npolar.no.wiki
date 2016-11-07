@@ -81,7 +81,7 @@ If an error occurs, you will receive an HTTP error status code from the API corr
 
 200 OK <br />
 400 "Missing or blank request id, cannot handle request" - Bad request <br />
-400 "document with no body" - Bad request <br />
+400 "Document with no body" - Bad request <br />
 403 "You are not allowed to access the resource or your credentials are wrong" -Forbidden. <br />
 405 "The following HTTP methods are allowed"- Method Not Allowed. <br />
 406 "Unacceptable format, this API endpoint supports the following formats" - Not Acceptable <br />
