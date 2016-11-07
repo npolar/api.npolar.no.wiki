@@ -79,16 +79,16 @@ http://api.npolar.no/polar-bear/incident/?q=&filter-incident.datetime=2002-01-01
 ##Error handling
 If an error occurs, you will receive an HTTP error status code from the API corresponding to HTTP error messages:
 
-200 OK
-400 "Missing or blank request id, cannot handle request" - Bad request
-400 "document with no body" - Bad request
-403 "You are not allowed to access the resource or your credentials are wrong" -Forbidden.
-405 "The following HTTP methods are allowed"- Method Not Allowed.
-406 "Unacceptable format, this API endpoint supports the following formats" - Not Acceptable
-415, "Unsupported media type. Acceptable POST/PUT media types are" - Unsupported Media Type
-422  Unprocessable Entity (WebDAV; RFC 4918)
-500 "Polar bears ate your request" -  Internal Server Error 
-501 "No storage set for API endpoint, cannot handle request" - Not Implemented
+200 OK <br />
+400 "Missing or blank request id, cannot handle request" - Bad request <br />
+400 "document with no body" - Bad request <br />
+403 "You are not allowed to access the resource or your credentials are wrong" -Forbidden. <br />
+405 "The following HTTP methods are allowed"- Method Not Allowed. <br />
+406 "Unacceptable format, this API endpoint supports the following formats" - Not Acceptable <br />
+415, "Unsupported media type. Acceptable POST/PUT media types are" - Unsupported Media Type <br />
+422  Unprocessable Entity (WebDAV; RFC 4918) <br />
+500 "Polar bears ate your request" -  Internal Server Error <br />
+501 "No storage set for API endpoint, cannot handle request" - Not Implemented <br />
 
 Further explanations can be found at https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
