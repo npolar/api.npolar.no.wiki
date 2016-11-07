@@ -85,7 +85,7 @@ If an error occurs, you will receive an HTTP error status code from the API corr
 403 "You are not allowed to access the resource or your credentials are wrong" -Forbidden. <br />
 405 "The following HTTP methods are allowed"- Method Not Allowed. <br />
 406 "Unacceptable format, this API endpoint supports the following formats" - Not Acceptable <br />
-415, "Unsupported media type. Acceptable POST/PUT media types are" - Unsupported Media Type <br />
+415 "Unsupported media type. Acceptable POST/PUT media types are" - Unsupported Media Type <br />
 422  Unprocessable Entity (WebDAV; RFC 4918) <br />
 500 "Polar bears ate your request" -  Internal Server Error <br />
 501 "No storage set for API endpoint, cannot handle request" - Not Implemented <br />
