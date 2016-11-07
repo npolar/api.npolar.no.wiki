@@ -17,9 +17,9 @@ The database is also available through the [dataset API](https://api.npolar.no/d
 
 ###How to get data
 
-Many of NPIs datasets can be found under API endpoints: https://api.npolar.no/<dataset>
+Many of NPIs datasets can be found in the [API](https://api.npolar.no).
 
-where <dataset> represents a data collection, f.ex. https://api.npolar.no/oceanography containing oceanography data.
+where /<name> represents a data collection, f.ex. https://api.npolar.no/oceanography contains oceanography data.
 
 
 
