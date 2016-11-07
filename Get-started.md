@@ -19,15 +19,15 @@ The database is also available through the [dataset API](https://api.npolar.no/d
 
 Many of NPIs datasets can be found in the [API](https://api.npolar.no).
 
-where "/<name>" represents a data collection, f.ex. ["https://api.npolar.no/oceanography"](https://api.npolar.no/oceanography/?q=) contains oceanography data.
+where "/name" represents a data collection, f.ex. ["https://api.npolar.no/oceanography"](https://api.npolar.no/oceanography/?q=) contains oceanography data.
 
 
 
 To view the full dataset in HTML:
-"https://api.npolar.no/ <dataset> /?q=" f.ex. ["https://api.npolar.no/oceanography"](https://api.npolar.no/oceanography/?q=)
+"https://api.npolar.no/ name /?q=" f.ex. ["https://api.npolar.no/oceanography"](https://api.npolar.no/oceanography/?q=)
 
 Use HTTP GET to get JSON data:
-https://api.npolar.no/<dataset>/?q=&format=json f.ex. https://api.npolar.no/oceanography/?q=&format=json
+"https://api.npolar.no/ name /?q=&format=json" f.ex. ["https://api.npolar.no/oceanography/?q=&format=json"](https://api.npolar.no/oceanography/?q=&format=json)
 
 Content-type is application/json.
 
