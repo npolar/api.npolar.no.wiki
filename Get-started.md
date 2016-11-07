@@ -77,7 +77,7 @@ http://api.npolar.no/polar-bear/incident/?q=&filter-incident.datetime=2002-01-01
 
 
 ##Error handling
-If an error occurs, you will receive an HTTP error status code from the API corresponding to HTTP error messages:
+If an error occurs, you will receive an HTTP error status code from the API corresponding to the HTTP protocol error messages:
 
 200 OK <br />
 400 "Missing or blank request id, cannot handle request" - Bad request <br />
