@@ -71,8 +71,8 @@ Polar bear incidents filtered from year 2002:
 http://api.npolar.no/polar-bear/incident/?q=&filter-year-incident.datetime=2002
 
 
-NPI expeditions filtered from year 2007-2008 in csv format
-http://api.npolar.no/expedition/?q=&filter-activity.departed=2007-01-01T00:00:00Z..2008-01-01T00:00:00Z&format=csv
+NPI epolar bear insidents filtered from year 2007-2008 in csv format
+http://api.npolar.no/polar-bear/incident/?q=&filter-incident.datetime=2002-01-01T00:00:00Z..2003-01-01T00:00:00Z&format=csv
 
 
 
