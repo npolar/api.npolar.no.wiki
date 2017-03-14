@@ -1,9 +1,13 @@
-### JSON
-[**Official Norwegian names in Dronning Maud Land**](http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=name:name.@value,latitude,longitude,texts&format=json&limit=all&sort=properties.label&variant=array)
+#### Official Norwegian names in Dronning Maud Land
 
-### CSV
-[**Official Norwegian names in Dronning Maud Land**](
-http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=name:name.@value,latitude,longitude,texts&format=csv&limit=all)
+[**GeoJSON**](http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=type,geometry,name.@value,texts&format=geojson&limit=all&sort=properties.label)
+
+
+[**JSON**](http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=name:name.@value,latitude,longitude,texts&format=json&limit=all&sort=properties.label&variant=array)
+
+[**TSV**](
+http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=name:name.@value,latitude,longitude,texts&format=csv&limit=all&sort=properties.label)
+
 
 # WARNING
 All queries below are deprecated
