@@ -1,3 +1,6 @@
+### JSON
+[**Official Norwegian names in Dronning Maud Land**](http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=name:name.@value,latitude,longitude,texts&format=json&limit=all&sort=properties.label&variant=array)
+
 ### CSV
 [**Official Norwegian names in Dronning Maud Land**](
 http://api.npolar.no/placename/?q=&filter-area=Dronning+Maud+Land&filter-status=official&fields=name:name.@value,latitude,longitude,texts&format=csv&limit=all)
