@@ -14,9 +14,9 @@ wget -qO- $BASE | grep -Po '"filename"\s*:\s*"\K([^"]*)' | wget -nc --base=$BASE
 All uploaded files have a md5 checksum
 ```sh
 # Run in folder containing the downloaded files
-BASE="https://api.npolar.no/dataset/c3db82e3-adfa-413c-9523-5b3fb09708ed/_file" 
-wget -qO- $BASE | grep -Po '"md5sum"\s*:\s*"\K([^"]*)' > /tmp/md5
-wget -qO- $BASE | grep -Po '"filename"\s*:\s*"\K([^"]*)' > /tmp/filename
+META=`wget -qO- $BASE`
+echo $META | grep -Po '"md5sum"\s*:\s*"\K([^"]*)' > /tmp/md5
+echo $META | grep -Po '"filename"\s*:\s*"\K([^"]*)' > /tmp/filename
 paste /tmp/md5 /tmp/filename > md5sums.txt
 md5sum -c md5sums.txt
 
