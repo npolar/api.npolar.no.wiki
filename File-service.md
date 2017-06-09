@@ -5,5 +5,5 @@ The file server can return all attached files as a zip or tar.gz archive, but on
 **2-liner to download attached files sequentially**
 ```sh
 BASE="https://api.npolar.no/dataset/c3db82e3-adfa-413c-9523-5b3fb09708ed/_file" && UUID=`basename ${BASE%/*}` && mkdir -p $UUID && cd $UUID
-wget -qO- $BASE | grep -Po '"filename"\s*:\s*"\K([^"]*)' | wget --base=$BASE/ -i-
+wget -qO- $BASE | grep -Po '"filename"\s*:\s*"\K([^"]*)' | wget -nc --base=$BASE/ -i-
 ```
