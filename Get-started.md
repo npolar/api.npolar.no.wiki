@@ -1,12 +1,12 @@
-##Background
+## Background
 The Norwegian Polar Data Centre API is a service that lets users retrieve data from the Norwegian Polar Institute (NPI) by  HTML/JSON/CSV over HTTP. The API uses the same backend as the NPIs databases. Most of the data is publicly available under the [CC 3.0 licence] (https://creativecommons.org/licenses/by/3.0/). Some of the newer data is currently only available upon request, for the data their API is not publicly available.
 
 
 
-##How to get started
+## How to get started
 
 
-###Where to find data
+### Where to find data
 
 We recommend looking for research data in our [dataset database](https://data.npolar.no/dataset). Here you can find a short description of the data.
 
@@ -15,7 +15,7 @@ The database is also available through the [dataset API](https://api.npolar.no/d
 
 
 
-###How to get data
+### How to get data
 
 Many of NPIs datasets can be found in the [API](https://api.npolar.no).
 
@@ -53,7 +53,7 @@ curl -XGET "https://api.npolar.no/inventory/?q=&format=json"  -H "Content-Type: 
 
 
 
-###Getting dataset subsets
+### Getting dataset subsets
 
 For filtering, faceting, aggregations see https://github.com/npolar/icelastic
 
@@ -76,7 +76,7 @@ http://api.npolar.no/polar-bear/incident/?q=&filter-incident.datetime=2002-01-01
 
 
 
-##Error handling
+## Error handling
 If an error occurs, you will receive an HTTP error status code from the API corresponding to the HTTP protocol error messages:
 
 200 OK <br />
@@ -94,6 +94,6 @@ Further explanations can be found at https://en.wikipedia.org/wiki/List_of_HTTP_
 
 
 
-##Encoding
+## Encoding
 The API supports UTF-8 charset. 
   
